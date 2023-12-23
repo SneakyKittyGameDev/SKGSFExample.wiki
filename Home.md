@@ -17,7 +17,7 @@ Each component has this option and is enabled by default. Since this system is c
 - SKGLightLaser
 - SKGMuzzle
 - SKGOptic
-- SKGOptional
+- SKGOptional - Can be ignored
 - SKGPhysicalMaterialModule
 - SKGProceduralAnim
 - SKGProjectile
