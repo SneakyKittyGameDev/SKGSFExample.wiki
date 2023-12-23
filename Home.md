@@ -1,7 +1,9 @@
 # Overview
 The way the components are designed, you add what you want.
-#### Example of above with Optics:
+### Example of above with Optics:
 You give the optic a SKGProceduralAnimComponent and that allows you to use it as an aiming device. If you want to be able to control the reticle such as cycling reticles, changing brightness, night vision settings, etc, you give it a SKGOpticComponent. If you want to make this a magnified optic, you add a SKGOpticSceneCaptureComponent.
+### SKGOptional Module
+This module can be ignored. It is used only for AI as it implements the IAISightTargetInterface so AI can more accurately target bones for visibility rather than just the middle of the pawn.
 
 ## Things each component shares:
 ### Gameplay Tags:
