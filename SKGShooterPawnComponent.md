@@ -23,9 +23,6 @@ Usage covered in the Night Vision section of the Wiki.
 If true, this will auto set whether or not your pawn has bUseControllerRotationYaw enabled.
 ### Max Pitch UP/Down/Left/Right:
 How much you can rotate in the corresponding directions from center when free looking.
-## Firearm Collision:
-### Firearm Collision Channel:
-The collision/trace channel to be used for firearm collision detection. I always recommend making a dedicated channel just for this purpose.
 ## Leaning - In progress:
 ### Max Lean Left/Right Angle:
 How much you can lean to the corresponding angle.
