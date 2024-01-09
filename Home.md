@@ -21,6 +21,7 @@ Each component has this option and is enabled by default. Since this system is c
 - SKGPhysicalMaterialModule
 - SKGProceduralAnim
 - SKGProjectile
+- SKGRangeFinder
 - SKGShooterFramework
 - SKGShooterFrameworkCore
 - SKGShooterFrameworkEditor
@@ -35,6 +36,7 @@ Each component has this option and is enabled by default. Since this system is c
 - SKGPhysicalMaterialModule
 - SKGProceduralAnimComponent
 - SKGOffHandIKComponent
+- SKGRangeFinderComponent
 - SKGAttachmentStatComponent
 - SKGCharacterMovementComponent
 - SKGFirearmComponent
