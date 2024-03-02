@@ -14,3 +14,9 @@ Each component comes with the gameplay tag interface already setup in the case t
 ### Reticle Material Index
 The Reticle Material Index is the material index that will be used for the reticle. In the examples below the Holosight has the material index of 1 while the Thermal optic has a material index of 0.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/828892d6-f0cc-4623-8336-cef16c6f6256)
+## Reticle Materials
+The Reticle Materials is an array of materials you can use to cycle between. For example if I want to be able to cycle between a red and green reticle, I would have two entries with one being red and one being green.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a0d663ac-0dd6-41df-9520-6c0fc2c11540)
+## Un Aimed Reticle Material - Un Aimed Capture Delay
+The Un Aimed Reticle Material and Un Aimed Capture Delay applies to magnified optics using a scene capture. When you stop aiming, it will wait the amount of time specified in the Un Aimed Capture Delay before changing the reticle material to the one specified in the Reticle Material. This is useful if you want to change it to something such as a simple glass material.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/bd6510b7-85c1-41ce-ab4c-2699af4fe123)
