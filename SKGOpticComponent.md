@@ -20,3 +20,5 @@ The Reticle Materials is an array of materials you can use to cycle between. For
 ## Un Aimed Reticle Material - Un Aimed Capture Delay
 The Un Aimed Reticle Material and Un Aimed Capture Delay applies to magnified optics using a scene capture. When you stop aiming, it will wait the amount of time specified in the Un Aimed Capture Delay before changing the reticle material to the one specified in the Reticle Material. This is useful if you want to change it to something such as a simple glass material.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/bd6510b7-85c1-41ce-ab4c-2699af4fe123)
+## Reticle Brightness Settings - Reticle Night Vision Brightness Settings
+The Reticle Brightness settings are different brightness levels you want the reticles to have.
