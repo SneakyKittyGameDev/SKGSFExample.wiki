@@ -82,4 +82,4 @@ If your optic is magnified it will return true, false otherwise.
 ### CycleReticle
 If you have multiple reticles assigned under your [Reticle Materials](#reticle-materials) it will cycle through them and assign them to your reticle.
 ### IncreaseReticleBrightness - DecreaseReticleBrightness
-These functions will change your reticles brightness defined in [Reticle Brightness Settings](#reticle-brightness-parameter-name---reticle-brightness-settings---reticle-night-vision-brightness-settings). If you are in Night Vision Mode, it will use the values defined in Reticle Night Vision Brightness Settings
+These functions will change your reticles brightness defined in [Reticle Brightness Settings](#reticle-brightness-parameter-name---reticle-brightness-settings---reticle-night-vision-brightness-settings). If you are in Night Vision Mode, it will use the values defined in [Reticle Night Vision Brightness Settings](#reticle-brightness-parameter-name---reticle-brightness-settings---reticle-night-vision-brightness-settings).
