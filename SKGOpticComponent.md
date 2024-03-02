@@ -1,4 +1,4 @@
-The purpose of this component is to act like an interface to the SKGSceneCaptureComponent so you don't interact with it directly, as well as offer several optic relation settings and functionality. For example it handles reticle brightness, cycling reticles, zeroing, magnification, etc.
+The purpose of this component is to act like an interface to the SKGOpticSceneCaptureComponent so you don't interact with it directly, as well as offer several optic relation settings and functionality. For example it handles reticle brightness, cycling reticles, zeroing, magnification, etc.
 
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/61dc5278-22b8-4af2-90cb-4cd592825762)
 # Details Panel
@@ -7,7 +7,7 @@ The purpose of this component is to act like an interface to the SKGSceneCapture
 The Optic Mesh Name is the name of the Static/Skeletal Mesh Component on your blueprint.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2ac84251-3cad-4154-a95b-f06bceda904b)
 ### Optic Scene Capture Component Name
-The Optic Scene Capture Component Name is the name of SKGSceneCaptureComponent added to your magnified optics. This is not a mandatory field and is only used on optics that have the SKGSceneCaptureComponent on them. This is subject to modification in the future as I want to support both zooming with a SKGSceneCaptureComponent as well as traditional style without.
+The Optic Scene Capture Component Name is the name of SKGOpticSceneCaptureComponent added to your magnified optics. This is not a mandatory field and is only used on optics that have the SKGOpticSceneCaptureComponent on them. This is subject to modification in the future as I want to support both zooming with a SKGOpticSceneCaptureComponent as well as traditional style without.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/de620fdf-4469-4926-8978-530412e96676)
 ### Gameplay Tags
 Each component comes with the gameplay tag interface already setup in the case that you might want to utilize one of the components with GAS (Gameplay Ability System).
@@ -26,7 +26,7 @@ The Reticle Materials is an array of materials you can use to cycle between. For
 
 #### Un Aimed Reticle Material - Un Aimed Capture Delay
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/bd6510b7-85c1-41ce-ab4c-2699af4fe123)
-The Un Aimed Reticle Material and Un Aimed Capture Delay applies to magnified optics using a SKGSceneCaptureComponent. When you stop aiming, it will wait the amount of time specified in the Un Aimed Capture Delay before changing the reticle material to the one specified in the Reticle Material. This is useful if you want to change it to something such as a simple glass material.
+The Un Aimed Reticle Material and Un Aimed Capture Delay applies to magnified optics using a SKGOpticSceneCaptureComponent . When you stop aiming, it will wait the amount of time specified in the Un Aimed Capture Delay before changing the reticle material to the one specified in the Reticle Material. This is useful if you want to change it to something such as a simple glass material.
 
 #### Reticle Brightness Parameter Name - Reticle Brightness Settings - Reticle Night Vision Brightness Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6566adef-858e-48d2-9802-ff19e321ab1f)
@@ -37,7 +37,7 @@ The Reticle Brightness settings are different brightness levels you want the ret
 
 ### Magnification Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/13afab19-1260-4eec-9eea-3543ada90534)
-The Magnification Settings apply only to magnified optics using the SKGSceneCaptureComponent (Currently).
+The Magnification Settings apply only to magnified optics using the SKGOpticSceneCaptureComponent (Currently).
 
 #### Magnifications
 Magnifications is an array of zoom levels/magnification you want the optic to use. For example, the provided LPVO uses 1.0, 2.5, 5.0, 8.0 as it is a 1-8 power optic.
@@ -56,7 +56,7 @@ Second Focal Plane: Your reticle will not scale/change at all as you change magn
 
 ### Optic Zero Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/624b2a2c-b7b2-4f29-a1dc-7bf96b04cdd9)
-The Optic Zero Settings apply only to magnified optics using the SKGSceneCaptureComponent (Currently).
+The Optic Zero Settings apply only to magnified optics using the SKGOpticSceneCaptureComponent (Currently).
 
 #### Adjustment Type - Adjustment Amount
 The Adjustment Amount option changes based on the Adjustment Type. If MRAD you will see MRADAdjustment Amount, if MOA you will see MOAAdjustment Amount.\
@@ -74,9 +74,9 @@ If true, your optic will start with a random amount of clicks defined in Random 
 # Functions
 ## SKGOptic Category
 #### StartedAiming
-If using a SKGSceneCaptureComponent it will start capture.
+If using a SKGOpticSceneCaptureComponent it will start capture.
 #### StoppedAiming
-If using a SKGSceneCaptureComponent it will stop capture.
+If using a SKGOpticSceneCaptureComponent it will stop capture.
 #### IsMagnifiedOptic
 If your optic is magnified it will return true, false otherwise.
 #### GetOpticMesh
@@ -92,7 +92,7 @@ Calling this will switch the reticle between the defined [regular](#reticle-brig
 
 ## Zoom Category
 #### ZoomIn - ZoomOut
-These functions will zoom in and out optics that (currently) implement the SKGSceneCaptureComponent based on your [Magnification Settings](#magnifications).
+These functions will zoom in and out optics that (currently) implement the SKGOpticSceneCaptureComponent based on your [Magnification Settings](#magnifications).
 #### GetCurrentMagnification
 This function will return the magnification your optic is currently on.
 
