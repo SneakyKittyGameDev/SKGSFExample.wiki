@@ -1,3 +1,5 @@
+The purpose of this component is to act like an interface to the SKGSceneCaptureComponent so you don't interact with it directly, as well as offer several optic relation settings and functionality. For example it handles reticle brightness, cycling reticles, zeroing, magnification, etc.
+
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/61dc5278-22b8-4af2-90cb-4cd592825762)
 # Details Panel
 ## Initalize
