@@ -71,31 +71,31 @@ If true, your optic will start with a random amount of clicks defined in Random 
 
 # Functions
 ## SKGOptic Category
-### StartedAiming
+#### StartedAiming
 If using a SKGSceneCaptureComponent it will start capture.
-### StoppedAiming
+#### StoppedAiming
 If using a SKGSceneCaptureComponent it will stop capture.
-### IsMagnifiedOptic
+#### IsMagnifiedOptic
 If your optic is magnified it will return true, false otherwise.
-### GetOpticMesh
+#### GetOpticMesh
 This function will return the mesh of your optic.
 
 ## Reticle Category
-### CycleReticle
+#### CycleReticle
 If you have multiple reticles assigned under your [Reticle Materials](#reticle-materials) it will cycle through them and assign them to your reticle.
-### IncreaseReticleBrightness - DecreaseReticleBrightness
+#### IncreaseReticleBrightness - DecreaseReticleBrightness
 These functions will change your reticles brightness defined in [Reticle Brightness Settings](#reticle-brightness-parameter-name---reticle-brightness-settings---reticle-night-vision-brightness-settings). If you are in Night Vision Mode, it will use the values defined in [Reticle Night Vision Brightness Settings](#reticle-brightness-parameter-name---reticle-brightness-settings---reticle-night-vision-brightness-settings).
-### ToggleReticleNightVisionMode
+#### ToggleReticleNightVisionMode
 Calling this will switch the reticle between the defined [regular](#reticle-brightness-parameter-name---reticle-brightness-settings---reticle-night-vision-brightness-settings) and [night vision mode brightness settings](#reticle-brightness-parameter-name---reticle-brightness-settings---reticle-night-vision-brightness-settings).
 
 ## Zoom Category
-### ZoomIn - ZoomOut
+#### ZoomIn - ZoomOut
 These functions will zoom in and out optics that (currently) implement the SKGSceneCaptureComponent based on your [Magnification Settings](#magnifications).
-### GetCurrentMagnification
+#### GetCurrentMagnification
 This function will return the magnification your optic is currently on.
 
 ## Zero Category
-### PointOfImpactUpDownDefault - PointOfImpactLeftRightDefault
+#### PointOfImpactUpDownDefault - PointOfImpactLeftRightDefault
 These functions will reset your elevation/windage back to your zero. For example if you changed your clicks on elevation or windage, it will reset them back to zero.
-### PointOfImpactUp/Down/Left/Right
+#### PointOfImpactUp/Down/Left/Right
 These functions will adjust your elevation and windage based on the amount of clicks you pass in. For example, an optic set to use MRAD at 0.1 mils will adjust at 1/10th of a mil per click.
