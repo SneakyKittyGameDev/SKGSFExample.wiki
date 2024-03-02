@@ -65,4 +65,4 @@ MOA: Adjustments will be made in MOA
 If true, your optic will start with the amount of clicks defined in Default Elevation/Windage Clicks.
 
 #### Start With Random Zero
-    If true, your optic will start with a random amount of clicks defined in Random Max Elevation/Windage Clicks. Default is 25 so it will range from -25 to 25.
+If true, your optic will start with a random amount of clicks defined in Random Max Elevation/Windage Clicks. Default is 25 so it will range from -25 to 25.
