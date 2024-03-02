@@ -27,5 +27,5 @@ The Un Aimed Reticle Material and Un Aimed Capture Delay applies to magnified op
 
 ## Reticle Brightness Parameter Name - Reticle Brightness Settings - Reticle Night Vision Brightness Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6566adef-858e-48d2-9802-ff19e321ab1f)
-The Reticle Brightness Parameter Name applies to the reticle brightness parameter in the material instance. Provided in the example project are many materials and material functions already preconfigured for you. The default parameter name "ReticleBrightness" applies to the provided material parameter names.
+The Reticle Brightness Parameter Name applies to the reticle brightness parameter in the material instance. Provided in the example project are many materials and material functions already preconfigured for you. The default parameter name "ReticleBrightness" applies to the provided material parameter names.\
 The Reticle Brightness settings are different brightness levels you want the reticles to have.
