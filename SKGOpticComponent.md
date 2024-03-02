@@ -80,4 +80,4 @@ If your optic is magnified it will return true, false otherwise.
 
 ## Reticle Category
 ### Cycle Reticle
-If you have multiple reticles assigned under your [[ Link text | #Reticle Materials]]
+If you have multiple reticles assigned under your [here](#reticle-materials)
