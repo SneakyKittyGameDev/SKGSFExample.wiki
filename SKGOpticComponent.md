@@ -70,4 +70,4 @@ If true, your optic will start with a random amount of clicks defined in Random 
 
 
 # Functions
-## Function Example Test
+### Test Func
