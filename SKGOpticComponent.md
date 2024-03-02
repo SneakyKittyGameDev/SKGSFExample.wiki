@@ -70,4 +70,14 @@ If true, your optic will start with a random amount of clicks defined in Random 
 
 
 # Functions
-### Test Func
+## SKGOptic Category
+### StartedAiming
+If using a SKGSceneCaptureComponent it will start capture.
+### StoppedAiming
+If using a SKGSceneCaptureComponent it will stop capture.
+### IsMagnifiedOptic
+If your optic is magnified it will return true, false otherwise.
+
+## Reticle Category
+### Cycle Reticle
+If you have multiple reticles assigned under your [[ Link text | #Reticle Materials]]
