@@ -119,3 +119,11 @@ Same as the above but for rotation.
 ### Pose Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/1364b2be-d46d-46b5-99dd-809efe5a0e98) \
 This is an array of custom poses. More can be read about them on another page of the wiki, hopefully I remember to edit this to provide a link to it, if I forgot let me know, or look to the right to find the page on poses.
+
+
+# Functions
+## Aim Category
+### GetProceduralAimingSettings
+This function returns the current aiming settings used for this component.
+### CanAim
+This function returns true based on whether or not the component [can aim](#can-aim), false if not aimable.
