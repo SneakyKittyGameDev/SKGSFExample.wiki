@@ -33,11 +33,11 @@ This function returns the procedural stats utilized by the procedural animation 
 
 ## Zero Category
 ### ZeroOpticsForZeroAtLocation
-This function currently only works for optics with scene captures (future plans). It will iterate over them and zero them for the given location returned by the SKGProjectileWorldSubsystem. It was written this way to allow for a more universal approach and support for multiple projectile systems.
+This function currently only works for optics with scene captures (future plans). It will iterate over them and zero them for the given location returned by the [SKGProjectileWorldSubsystem](SKGProjectileWorldSubsystem). It was written this way to allow for a more universal approach and support for multiple projectile systems.
 
 ## Muzzle Category
 ### ShotPerformed
-This function will call ShotPerformed on each part of the firearm that contains a SKGMuzzleComponent. See the [SKGMuzzleComponent](GOES NO WHERE FOR NOW) for what the function does down stream (used for the muzzle temperature system).
+This function will call ShotPerformed on each part of the firearm that contains a SKGMuzzleComponent. See the [SKGMuzzleComponent](SKGMuzzleComponent) for what the function does down stream (used for the muzzle temperature system).
 ### GetMuzzleProjectileSocketTransform
 This function will return the transform needed to launch the projectile from the muzzle with the given zero and accuracy set.
 ### GetMuzzleProjectileTransforms
@@ -55,4 +55,43 @@ This function will switch [aiming devices](SKGProceduralAnimComponent) for what 
 ### StartPointAiming
 This function will start using the point aiming socket setup in this component.
 ### StopPointAiming
-This function will stop the point aiming and return you back to aiming with your normal aiming devices (such as optics).
+This function will stop the point aiming and return you back to aiming with your normal [aiming devices](SKGProceduralAnimComponent).
+### IsPointAiming
+This function returns true if you are currently point aiming, otherwise it returns false.
+### GetAimSocketWorldTransform
+This function returns the current [aiming device](SKGProceduralAnimComponent) aim socket transform in world space.
+
+## FirearmStats Category
+### SetFirearmStats
+This function will set the firearm stats directly. Likely unused but there just incase.
+
+## Getters
+### GetProceduralAnimComponents
+This function returns all the currently found [SKGProceduralAnimComponents](SKGProceduralAnimComponent).
+### GetOffHandIKComponents
+This function returns all the currently found [SKGOffHandIKComponents](SKGOffHandIKComponent).
+### GetLightLaserComponents
+This function returns all the currently found [SKGLightLaserComponents](SKGLightLaserComponent).
+### GetMuzzleComponents
+This function returns all the currently found [SKGMuzzleComponents](SKGMuzzleComponent).
+### GetAttachmentStatComponents
+This function returns all the currently found [SKGFirearmAttachmentStatComponents](SKGProceduralAnimComponent).
+### GetFirearmStats
+This function returns the current stats of the firearm
+### GetAttachmentManagerComponent
+This function returns the current [SKGAttachmentManagercomponent](SKGAttachmentManagercomponent).
+### GetCurrentProceduralAnimComponent
+This function returns the current [SKGProceduralAnimComponent](SKGProceduralAnimComponent).
+### GetCurrentOffHandIKComponent
+This function returns the current [SKGOffHandIKComponent](SKGOffHandIKComponent).
+### GetCurrentMuzzleComponent
+This function returns the current [SKGMuzzleComponent](SKGMuzzleComponent).
+### GetCurrentOpticComponent
+This function returns the current [SKGOpticComponent](SKGOpticComponent).
+### GetCurrentStockComponent
+This function returns the current [SKGStockComponent](SKGStockComponent).
+
+
+# Events - Subject To Change
+### OnAimingDeviceCycles
+This event fires whenever your [aiming devices](SKGProceduralAnimComponent) changes.
