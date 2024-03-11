@@ -15,3 +15,8 @@ This is the length of pull for when the stock is Folded. For example, on an unde
 
 
 # Functions
+## SKGStock category
+### SetOffset
+This function is what the attachment system/firearm component automatically handles. For example, if you extend a M4 stock on the buffer tube, you would pass in a value greater than 0 and this would alter your length of pull in game.
+### Fold
+This function will trigger the stock to fold if [Can Be Folded](#can-be-folded) is true.
