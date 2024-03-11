@@ -37,4 +37,22 @@ This function currently only works for optics with scene captures (future plans)
 
 ## Muzzle Category
 ### ShotPerformed
-This function will call ShotPerformed on each part of the firearm that contains a SKGMuzzleComponent. See the [SKGMuzzleComponent](/user/repository_name/wiki/page_name#title) for what the 
+This function will call ShotPerformed on each part of the firearm that contains a SKGMuzzleComponent. See the [SKGMuzzleComponent](GOES NO WHERE FOR NOW) for what the function does down stream (used for the muzzle temperature system).
+### GetMuzzleProjectileSocketTransform
+This function will return the transform needed to launch the projectile from the muzzle with the given zero and accuracy set.
+### GetMuzzleProjectileTransforms
+This function does the same as GetMuzzleProjectileSocketTransform but will return an array of transforms used to launch a projectile. Useful for shotguns.
+### GetMuzzleTransform
+This function returns the raw transform of the current muzzle components muzzle.
+
+## Pose Category
+### GetPose
+This function returns true if the pose is found and output the found pose.
+
+## Aim Category
+### CycleAimingDevice
+This function will switch [aiming devices](SKGProceduralAnimComponent) for what the function does down stream (used for the muzzle temperature system). For example if you have multiple red dots on your firearm, it will cycle through them one at a time for aiming as the function is called.
+### StartPointAiming
+This function will start using the point aiming socket setup in this component.
+### StopPointAiming
+This function will stop the point aiming and return you back to aiming with your normal aiming devices (such as optics).
