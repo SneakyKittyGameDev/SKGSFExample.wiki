@@ -11,7 +11,7 @@ This option ties hand in hand with the attachment system out of the box. The fir
 ### Unfolded Length Of Pull
 This is the length of pull for when the stock is unfolded.
 ### Folded Length Of Pull
-\\\\\\\\\\\\\\\\\\\\\\\\
+\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k\k
 This is the length of pull for when the stock is Folded. For example, on an under folding AK the Unfolded Length Of Pull might be 0 but the Folded Length Of Pull might be -3.
 
 
