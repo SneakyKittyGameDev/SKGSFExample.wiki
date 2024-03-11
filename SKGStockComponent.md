@@ -7,7 +7,7 @@ The purpose of this component is to allow for length of pull (google it) functio
 ### Can Be Folded
 This option allows you to be able to fold/unfold the stock when true, if false this functionality is ignored.
 ### Can Be Affected By Offset
-This option ties hand in hand with the attachment system out of the box. The firearm component will bind to the attachment component of the stock automatically. When you extend or collapse the stock, it will automatically set the offset in the stock component.
+This option ties hand in hand with the attachment system out of the box. The SKGFirearmComponent will bind to the attachment component of the stock automatically. When you extend or collapse the stock, it will automatically set the offset in the stock component.
 ### Unfolded Length Of Pull
 This is the length of pull for when the stock is unfolded.
 ### Folded Length Of Pull
@@ -17,7 +17,7 @@ This is the length of pull for when the stock is Folded. For example, on an unde
 # Functions
 ## SKGStock category
 ### SetOffset
-This function is what the attachment system/firearm component automatically handles. For example, if you extend a M4 stock on the buffer tube, you would pass in a value greater than 0 and this would alter your length of pull in game. If [Can Be Affected By Offset](#can-be-affected-by-offset) is false, it nothing will happen.
+This function is what the attachment system/SKGFirearmComponent automatically handles. For example, if you extend a M4 stock on the buffer tube, you would pass in a value greater than 0 and this would alter your length of pull in game. If [Can Be Affected By Offset](#can-be-affected-by-offset) is false, it nothing will happen.
 ### Fold
 This function will trigger the stock to fold if [Can Be Folded](#can-be-folded) is true.
 ### Unfold
