@@ -117,5 +117,5 @@ The speed at which the location recoil is interpolated back to 0.
 Same as the above but for rotation.
 
 ### Pose Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/1364b2be-d46d-46b5-99dd-809efe5a0e98)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/1364b2be-d46d-46b5-99dd-809efe5a0e98) \
 This is an array of custom poses. More can be read about them on another page of the wiki, hopefully I remember to edit this to provide a link to it, if I forgot let me know, or look to the right to find the page on poses.
