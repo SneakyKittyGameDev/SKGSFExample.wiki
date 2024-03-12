@@ -47,3 +47,67 @@ This is the max angle you can lean left/right. The max is 45 due to compression,
 This is specific to firearm collision, but it will print out the hit actor to the screen from the firearm collision trace.
 ### Draw Debug Trace
 This is specific to firearm collision, but it will draw the debug trace of the firearm collision trace.
+
+
+# Functions
+## HeldActor Category
+### SetHeldActor
+This function is core to letting actors (such as firearms) interact with the system. When you pickup a firearm, SetHeldActor must be called.
+### ClearHeldActor
+This function is core to clearing the actors from use. For example when you drop a firearm, ClearHeldActor must be called.
+
+## AnimationLayer Category
+### LinkAnimLayerClass
+This function will link the set [Linked Anim Layer Class](#linked-anim-layer-class) to the anim instance.
+### LinkAnimLayerClassByInstance
+This function will link the set [Linked Anim Layer Class](#linked-anim-layer-class) to the specific anim instance passed into the function.
+### UnlinkAnimLayerClass
+This function will unlink the set [Linked Anim Layer Class](#linked-anim-layer-class) from the anim instance.
+### UnlinkAnimLayerClassByInstance
+This function will unlink the set [Linked Anim Layer Class](#linked-anim-layer-class) from the specific anim instance passed into the function.
+
+## FreeLook Category
+### CanAddYaw - CanAddPitch
+These functions check to see if you can apply more yaw/pitch when free looking or if you have hit the max limit.
+### StartFreeLook
+When called, this function will start the system for free looking.
+### StopFreeLook
+When called, this function will stop the system for free looking.
+### IsFreeLooking
+This function will return true if you are currently free looking, will return false otherwise.
+
+## MouseInput Category
+### SetMouseInput
+This function is required for use with deadzone as it runs on the received moused input. Takes in the X and Y from the mouse input.
+
+## Sensitivity Category
+### GetMagnificationSensitivityMultiplier
+This function will return the given multiplier for you to use with your input (X and Y) for the mouse. It lets your mouse sensitivity scale with the magnification/zoom amount.
+
+## Leaning Category
+### LeanLeft/Right
+These functions take in a TargetAngle, this angle is the goal in which you want to lean to. This allows for incremental leaning.
+### StopLeaningLeft/Right
+These functions will stop the lean from the given direction.
+### GetTargetLeanAngle
+This function returns the current target lean angle (the angle your trying to lean).
+
+## ProceduralAnimation Category
+### StartAiming
+This function will start aiming with the given held firearm or optic.
+### StopAiming
+This function will stop aiming with the given held firearm or optic.
+### IsAiming
+This function will return true if you are currently aiming, false if you are not.
+### SetUseFirstPersonProceduralsAsLocal
+This is the default. Basically it will make the set procedurals use the first person settings for the local client.
+### SetUseThirdPersonProceduralsAsLocal
+This function will make the set procedurals use the third person settings for the local client (useful for third person mode).
+### SetSwayMultiplier
+This function will change the amount of sway you have. This is useful for injuries and steady aim.
+### ResetSwayMultiplier
+This function will reset the sway multiplier back to it's default.
+### GetUsingCustomSwayMultiplier
+This will return true if you called SetSwayMultiplier without resetting it (using a value different than the default).
+### PerformProceduralRecoil
+This function will perform procedural recoil using the given settings from the [SKGProceduralAnimComponent](SKGProceduralAnimComponent) on the firearm.
