@@ -71,3 +71,25 @@ This function returns a simple true/false for easier use with branches. True if 
 This function will set the flashlights brightness intensity based on the given index setup in [Light Intensities](#light-intensities). If you are in infrared mode it will use the [Light Intensities Infrared](#light-intensities-infrared).
 ### CycleLightIntensity
 This function will iterate over each [Light Intensities](#light-intensities). If you are in infrared mode it will use the [Light Intensities Infrared](#light-intensities-infrared).
+
+## Getters
+### GetLightSoure
+This function returns the light source found from [Light Component Name](#light-component-name).
+### GetLaserMesh
+This function returns the laser found from [Laser Mesh Component Name](#laser-mesh-component-name).
+### GetLaserDot
+This function returns the laser dot found from [Laser Dot Component Name](#laser-dot-component-name).
+### IsInInfraredMode
+This function returns true if the device is currently in infrared mode, false if not.
+
+## Events
+### OnLaserStateChanged
+This event will fire each time the laser state is changed and pass in the new laser state.
+### OnLightModeChanged
+This event will fire each time the light state is changed and pass in the new light state.
+### OnInfraredModeChanged
+This event will fire each time infrared mode is changed and pass in the new infrared mode.
+### OnLightStrobed
+This event will fire each time the light is strobed on/off and will pass in the state of on/off.
+### OnLaserImpact
+This event will fire each time the laser makes am impact and will pass in the resulting hit information as well as whether or not a valid hit was made.
