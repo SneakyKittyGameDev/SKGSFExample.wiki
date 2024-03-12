@@ -1,9 +1,9 @@
 The purpose of this component is to offer a simple to use flashlight and laser whether it be handheld or a firearm attachment. You do not need to setup both a flashlight and a laser, one or the other can be used such as only a flashlight or only a laser or both.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/fe8dda00-0ae9-4dff-84ac-f85f1db4a96f)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/e838c31f-4ace-4cbd-ab20-e0f157e9ce5f)
 
 # Details Panel
 ## Initialize
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/efcad58e-c201-4a4f-947e-c91114d328d3)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/87b24aec-98d1-4f64-aef1-ca4bce204e87)
 ### Light Component Name
 This is the name of the light component. In the example it is a spotlight.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/835dc30d-6c4e-4258-835e-e46a12ebfac6)
@@ -17,9 +17,9 @@ This is the name of the laser dot to be used.
 If this is true, this light/laser can go in/out of infrared mode (for use with night vision).
 
 ## Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/f0f65a03-bfd1-40c3-829d-16c7832cec11)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/31367b3a-ed5f-4edc-95cd-1b3e3556bc97)
 ### Laser Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6255fd37-9aa0-4d8b-8d73-d68edf5da312)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/72d0b6e2-ed75-465d-be7b-66af3f1cf889)
 #### Max Laser Distance
 This is the furthest distance the laser can go. If it goes beyond this range it essentially becomes invisible.
 #### Laser Scale Factor
@@ -32,7 +32,7 @@ This is the material the laser will switch to when infrared mode is enabled.
 This is the material the laser dot will switch to when infrared mode is enabled.
 
 ### Light Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/86099bd8-fd9e-4541-a2b5-8a26a8104621)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/c82f1e83-90c5-4f2e-8883-4e57e8524e99)
 #### Light Strobe Interval
 This is how delay between strobes when the light is set to be in strobe mode.
 #### Light Intensities
