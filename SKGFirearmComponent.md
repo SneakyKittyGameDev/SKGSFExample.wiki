@@ -3,13 +3,15 @@ This component is exclusive to firearm usage and primarily acts as an interface 
 
 # Details Panel
 ## Initialize:
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/906a7881-fb18-46ee-95d7-4800050cf442)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/0ef41886-e1b5-4233-8c06-2bdc326e646a)
 ### Firearm Mesh Component Name:
 The mesh component (static or skeletal) of your firearm.
 ### Attachment Manager Component Name:
 The name of your attachment manager component.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/906a7881-fb18-46ee-95d7-4800050cf442)
 
 ## FirearmCollision:
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6ffc7151-0079-4d4a-92d5-4351fb505e6b)
 ### Use Firearm Collision:
 If true, the firearm collision system will be used for this particular firearm.
 ### Firearm Collision Trace Diameter:
