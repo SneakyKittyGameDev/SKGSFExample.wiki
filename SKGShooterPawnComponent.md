@@ -111,3 +111,29 @@ This function will reset the sway multiplier back to it's default.
 This will return true if you called SetSwayMultiplier without resetting it (using a value different than the default).
 ### PerformProceduralRecoil
 This function will perform procedural recoil using the given settings from the [SKGProceduralAnimComponent](SKGProceduralAnimComponent) on the firearm.
+### PerformProceduralPose
+This function will trigger the pose (if found) given by the passed in gameplay tag. If bExitPose is true, it will perform the exit pose of that pose.
+### PerformCustomCurve
+This function will trigger a curve to play based on the passed in CurveData.
+### SetOffHandIKToLeftHand
+This function will change you from using right handed procedurals to using left handed procedurals.
+### SetOffHandIKToRightHand
+This function will change you from using left handed procedurals to using right handed procedurals.
+### GetProceduralPoseData
+This function will return the pose data (if found) from the passed in gameplay tag.
+
+## Infrared Category
+### EnableInfraredMode
+This function will trigger the infrared mode from the [SKGShooterWorldSubsystem](SKGShooterWorldSubsystem) which will switch registered infrared devices (like the LightLaser) to infrared mode if they support it. It will also auto set the values in the [Material Parameter Collection](#night-vision-material-parameter-collection). Long story short, when you enable night vision just call this function.
+### DisableInfraredMode
+This function will trigger the infrared mode from the [SKGShooterWorldSubsystem](SKGShooterWorldSubsystem) which will switch registered infrared devices (like the LightLaser) to normal mode from infrared mode (if they are in it and if they support it). It will also auto set the values in the [Material Parameter Collection](#night-vision-material-parameter-collection). Long story short, when you disable night vision just call this function.
+
+## Components Category
+### GetCurrentFirearmComponent
+This will return the currently held [SKGFirearmComponent](SKGFirearmComponent).
+### GetCurrentProceduralAnimComponent
+This will return the currently held (or from a firearm) [SKGProceduralAnimComponent](SKGProceduralAnimComponent).
+### GetCurrentOpticComponent
+This will return the currently held (or from a firearm) [SKGOpticComponent](SKGOpticComponent).
+### GetCurrentLightLaserComponents
+This will return the currently held (or from a firearm) [SKGLightLaserComponents](SKGLightLaserComponent).
