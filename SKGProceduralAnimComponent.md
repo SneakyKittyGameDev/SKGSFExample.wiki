@@ -127,3 +127,26 @@ This is an array of custom poses. More can be read about them on another page of
 This function returns the current aiming settings used for this component.
 ### CanAim
 This function returns true based on whether or not the component [can aim](#can-aim), false if not aimable.
+### SetCanAim
+This function sets whether or not this procedural anim component is aimable.
+### GetAimWorldTransform
+This function returns the aim socket transform in world space.
+### CycleAimSocket
+This function will cycle which aim socket is used on the optic. For example, an Elcan would have two aim points, one through the optic and one ontop of the housing (the build in iron sights) so you would utilize the [Procedural Aim Socket Names](#procedural-aim-socket-names) and this function allows you to cycle between them.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/e352587c-40e4-4d7e-ae34-820ba919e09e)
+### StartPointAiming
+This function will start using the point aiming socket on the component.
+### StopPointAiming
+This function will stop using the point aiming socket on the component and switch back to the normal aim sockets.
+### UpdateAimOffset
+This function is called automatically by the [SKGShooterPawnComponent](SKGShooterPawnComponent) and [SKGFirearmComponent](SKGFirearmComponent) to set and update the aim socket for use with the procedurals.
+
+## Pose Category
+### GetPose
+This function returns true if the pose is found and output the found pose based on the given tag.
+
+## Getters
+### GetAimOffset
+This function returns the aim offset.
+### GetProceduralAnimMesh
+This function returns the mesh used with the system.
