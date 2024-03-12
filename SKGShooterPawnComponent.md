@@ -4,6 +4,7 @@ This component is what gets added to your pawn and allows you to easily interfac
 
 # Details
 ## Initialize:
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/8bd3aca1-c5d2-4fd5-84ff-153033d9d7fb)
 ### Linked Anim Layer Class
 This is the class to use for the procedurals that inherits from my anim instance. This is useful if you want to utilize the linked anim layer setup for a cleaner anim graph.
 ### Auto Setup Linked Anim Layer
@@ -26,6 +27,7 @@ The rate at which the Yaw will be replicated. It only gets replicated when the m
 Usage covered in the Night Vision section of the Wiki.
 
 ## Free Look:
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/535bfdc8-df26-47ab-b684-242c3278b8a0)
 ### Auto Set Use Controller Rotation Yaw:
 If true, this will auto set whether or not your pawn has bUseControllerRotationYaw enabled.
 ### Max Pitch UP/Down/Left/Right:
@@ -35,6 +37,7 @@ How much you can rotate in the corresponding directions from center when free lo
 How much you can lean to the corresponding angle.
 
 ## Leaning
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/963f22ac-b551-4f7a-bdb1-3c49b8234fc4)
 ### Use Spring Interp
 If true, it will utilize spring interpolation for the to/from when leaning/unleaning.
 ### Spring Interp Settings
@@ -43,6 +46,7 @@ Google these as they are standard for all spring interpolation.
 This is the max angle you can lean left/right. The max is 45 due to compression, however you can stack this with more than 1 lean node in the anim graph to lean as far as you want.
 
 ## Debug
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/c4ce8eda-2bf5-4bb1-b7a0-5da73c0ebd6d)
 ### Print Hit
 This is specific to firearm collision, but it will print out the hit actor to the screen from the firearm collision trace.
 ### Draw Debug Trace
