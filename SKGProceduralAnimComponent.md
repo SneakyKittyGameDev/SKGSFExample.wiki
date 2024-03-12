@@ -7,7 +7,8 @@ This component serves several purposes. For firearms, it allows for various offs
 ### Procedural Mesh Name
 This is the name of the mesh that the component finds and stores for use in calculating information such as the aiming. This would be the static or skeletal mesh component of your firearm, optic, laser, etc.
 ### Procedural Aim Socket Names
-These are the sockets to be used for aiming. For an optic where you want a single aim point, you would create a socket with the name X and position it in the center of the glass. Make sure the socket name matches that in the Procedural Aim Socket Names array. You can have as many of these as you wish.
+These are the sockets to be used for aiming. For an optic where you want a single aim point, you would create a socket with the name X and position it in the center of the glass. Make sure the socket name matches that in the Procedural Aim Socket Names array. You can have as many of these as you wish. In the example below with this Elcan, you would have two, one for the glass and one for the iron sights on top of the body.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/bd3dbcb5-34ec-4cc6-b870-30bcc14dacc1)
 ### Right Hand Dominate Point Aim Aim Socket Index
 This is the socket to be used for point aiming with firearms. This is useful for the component on a firearm. To use this, make a socket on the firearm mesh and name it X, offset this and rotate it around (such as canting it by 45 degrees) and put that socket name X in the Procedural Anim Socket Names array. Set the index to match whichever index that socket name X is in the array.
 ### Left Hand Dominate Point Aim Aim Socket Index
