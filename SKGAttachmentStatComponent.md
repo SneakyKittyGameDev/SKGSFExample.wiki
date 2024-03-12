@@ -9,3 +9,8 @@ This is the data asset to be used that defines the stats.
 # Data Asset
 By default, this data asset contains values for Weight, Ergonomics, Accuracy, Vertical Recoil, Horizontal Recoil, Muzzle Velocity Percentage, and Fire Rate Change Percentage.\
 The reason a data asset was used is so it can be extended in blueprint because C++ structs cannot be extended in blueprint.
+
+
+# Functions
+### GetAttachmentStats
+This function simply returns the set [Data Asset](#attachment-stats-data-asset) of the component.
