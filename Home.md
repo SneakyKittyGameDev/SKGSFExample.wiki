@@ -1,5 +1,5 @@
 # Overview
-This set of written documentation is currently being rewritten to improve readability and better explanations along with pictures.
+This is an overview. I should probably have something here but I have yet to write it.
 
 ### Module List:
 - SKGAnimGraphNodes
