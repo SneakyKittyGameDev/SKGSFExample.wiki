@@ -46,3 +46,28 @@ If you want a tarkov like system where you have a set series of modes to cycle t
 
 
 # Functions
+## LightLaser Category
+### SetInfraredMode
+This function sets the infrared mode on or off based on if you pass in True or False as a parameter.
+### CycleLightLaserMode
+This function will cycle your light/laser through the various states defined in [Light Laser Cycle Modes](#light-laser-cycle-modes).
+
+## Laser Category
+### SetLaserMode
+This function lets you set the laser mode, such as turning it on or off.
+### GetLaserMode
+This function returns the lasers current mode such as on or off
+### IsLaserOn
+This function returns a simple true/false for easier use with branches. True if the laser is on, False if it is off.
+
+## Light Category
+### SetLightMode
+This function will set the light mode based on what you pass in such as on, off, or strobe.
+### GetLightMode
+This function will return the current light mode such as on, off, or strobe.
+### IsLightOn
+This function returns a simple true/false for easier use with branches. True if the light is on or strobe, False if it is off.
+### SetLightIntensityIndex
+This function will set the flashlights brightness intensity based on the given index setup in [Light Intensities](#light-intensities). If you are in infrared mode it will use the [Light Intensities Infrared](#light-intensities-infrared).
+### CycleLightIntensity
+This function will iterate over each [Light Intensities](#light-intensities). If you are in infrared mode it will use the [Light Intensities Infrared](#light-intensities-infrared).
