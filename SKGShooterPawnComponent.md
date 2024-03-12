@@ -137,3 +137,30 @@ This will return the currently held (or from a firearm) [SKGProceduralAnimCompon
 This will return the currently held (or from a firearm) [SKGOpticComponent](SKGOpticComponent).
 ### GetCurrentLightLaserComponents
 This will return the currently held (or from a firearm) [SKGLightLaserComponents](SKGLightLaserComponent).
+
+## Misc Category
+### IsLocallyControlled
+This will return true if the owning pawn of this component is the local controller.
+### IsUsingFirstPersonProceduralsAsLocal
+This will return true if this component is set to use first person procedurals for their local client.
+### GetControlRotation
+This function will return the control rotation if you are the local controller, if you are remote it returns a custom replicated rotator that mimicks the control rotation.
+
+## Getters
+### GetProceduralShooterPawnData
+This will return the current procedural data specific to the pawn for use in your own anim graph such as the current held actors ProceduralAnimGameplayTag, bOffHandIKIsLeftHand, and FreeLookLookAtRotation for freelook.
+### GetCameraComponent
+This function will return the stored camera component.
+### GetPawnMesh
+This function will return the [First Person Mesh](#first-person-mesh-component-name) if locally controlled, otherwise it will return the [Third Person Mesh](#third-person-mesh-component-name).
+### GetOwningPawn
+This function will return the owning pawn of the component.
+### GetShooterFrameworkAnimInstance
+This function will return the set [SKGShooterFrameworkAnimInstance](SKGShooterFrameworkAnimInstance).
+
+
+# Events
+### OnPoseComplete
+This event fires when a pose has been completed (start to end or end to start).
+### OnHeldActorSet
+This event fires when the HeldActor is changed.
