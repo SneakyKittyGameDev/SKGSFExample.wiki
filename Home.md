@@ -25,7 +25,6 @@ This set of written documentation is currently being rewritten to improve readab
 - [SKGMuzzleComponent](SKGMuzzleComponent)
 - [SKGOpticComponent](SKGOpticComponent)
 - [SKGOpticSceneCaptureComponent](SKGOpticSceneCaptureComponent)
-- [SKGPhysicalMaterialModule](SKGPhysicalMaterialModule)
 - [SKGProceduralAnimComponent](SKGProceduralAnimComponent)
 - [SKGOffHandIKComponent](SKGOffHandIKComponent)
 - [SKGRangeFinderComponent](SKGRangeFinderComponent)
