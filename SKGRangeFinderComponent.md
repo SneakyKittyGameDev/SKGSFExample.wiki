@@ -14,6 +14,7 @@ This is the name of the text render component used for the range finder to displ
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6253b086-a222-4ba8-8182-f16986641350)
 
 ## Settings
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/c91f8ad7-0669-4059-a1d2-410aa2952044)
 ### Min Trace Distance
 This is the minimum distance that the range finder will read. If the hit is less than this distance away, 0 is returned.
 ### Max Trace Distance
