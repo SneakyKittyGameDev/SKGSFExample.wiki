@@ -28,7 +28,7 @@ This set of written documentation is currently being rewritten to improve readab
 - [SKGProceduralAnimComponent](SKGProceduralAnimComponent)
 - [SKGOffHandIKComponent](SKGOffHandIKComponent)
 - [SKGRangeFinderComponent](SKGRangeFinderComponent)
-- [SKGAttachmentStatComponent](SKGAttachmentStatComponent)
+- [SKGFirearmAttachmentStatComponent](SKGFirearmAttachmentStatComponent)
 - [SKGStockComponent](SKGStockComponent)
 - [SKGCharacterMovementComponent](SKGCharacterMovementComponent)
 - [SKGFirearmComponent](SKGFirearmComponent)
