@@ -21,4 +21,4 @@ This function gets called each time an SKGFirearmAttachmentStatComponent is adde
 ### RemoveFirearmAttachmentStats
 This function gets called each time an SKGFirearmAttachmentStatComponent is removed. The implementation by default subtracts the provided stats so if you still want that functionality but also want to extend it, make sure to call the parent function/Super.
 ### CalculateProceduralValues
-This function is where the freedom is. In here you define how each stat affects each procedural system. By default it simply uses the default values set in the details panel of the [SKGProceduralAnimComponent](SKGProceduralAnimComponent).
+This function is where the freedom is. It gets called each time the firearm stats replicate so the calculation is done locally so you can affect it differently for local and remote clients if you wish. In here you define how each stat affects each procedural system. By default it simply uses the default values set in the details panel of the [SKGProceduralAnimComponent](SKGProceduralAnimComponent).
