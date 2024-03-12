@@ -28,7 +28,7 @@ If this is true, a random attachment will be used from the [Compatible Attachmen
 ### Default Attachment
 If set, this will spawn the specified attachment automatically upon spawn only if the attachment is compatible based on the setting below.
 ### Compatible Attachments
-This is an array of data assets. In each data asset you define what attachments are allowed in each asset, then you can use them in combination with each other.
+This is an array of data assets. In each data asset you define what attachments are allowed in each asset, then you can use them in combination with each other. Leave this empty if you want all attachments to be compatible.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/f6cd751c-a5e2-4a1c-a7b2-1c1ec19c55a4)
 
 ### Settings
@@ -51,3 +51,89 @@ This is how far in the forward direction an attachment is allowed to move. For e
 
 #### Attachment Rules
 These are the rules that are applied when AttachToComponent is called. Default values here are sufficient but still customizable incase you need something different.
+
+
+# Functions
+## Attachment Category
+### TryLoadSetupAttachment
+This function will load the passed in soft pointer to a class asynchronously. Once loaded it will try to spawn, setup, and attach the attachment.
+### TrySetupAttachment
+This function will try to spawn, setup, and attach the attachment from the passed in class.
+### TrySetupExistingAttachment
+This function will try to setup and attach the passed in attachment.
+### TrySetupExistingAttachmentNoAttach
+This function will try to setup the passed in attachment without attaching it. This is useful if you are using other systems that handle the attaching already.
+### RemoveAttachment
+This function will remove the attachment from the system, but it will not detach or destroy it. This is useful if you are going to be dropping this attachment to the ground or adding it to an inventory or just passing it along to another system.
+### DestroyAttachment
+This function will remove the attachment from the system and destroy it.
+### HasAttachment
+This function will return true if it holds a valid attachment registered with the system.
+
+## Compatibility Category
+### GetCompatibleAttachments
+This function will return the created list of compatible attachments defined in [Compatible Attachments](#compatible-attachments).
+### IsAttachmentClassCompatible
+This function is overridable. By default it will return true if the passed in class is compatible with the attachments defined in [Compatible Attachments](#compatible-attachments).
+### IsAttachmentCompatible
+This function is overridable. By default it will return true if the passed in attachment is compatible with the attachments defined in [Compatible Attachments](#compatible-attachments).
+
+## Preview Category
+### SetPreviewAttachment
+This function will create a locally spawned preview of the given attachment class you pass in. If there is an existing attachment it will simply hide it to only display the preview.
+### DestroyPreviewAttachment
+This function will destroy the spawned preview attachment. If there is an existing attachment it will unhide it so everything is back to normal.
+
+## Offset Category
+### FinalizeAttachmentOffset
+This function is used when [Replicate Offset Each Change](#replicate-offset-each-change) is set to false. This must be called to replicate the offset.
+### SetAttachmentOffset
+This function will set the offset for the attachment to the passed in value. It is clamped between [Minimum Offset Allowed](#minimum-offset-allowed) and [Maximum Offset Allowed](#maximum-offset-allowed) and utilizes the [Offset Snap Distance](#offset-snap-distance) to jump to the nearest snap point if defined.
+### IncrementOffset
+This function will increment the offset by the [Offset Snap Distance](#offset-snap-distance). It is clamped between [Minimum Offset Allowed](#minimum-offset-allowed) and [Maximum Offset Allowed](#maximum-offset-allowed).
+### DecrementOffset
+This function will decrement the offset by the [Offset Snap Distance](#offset-snap-distance). It is clamped between [Minimum Offset Allowed](#minimum-offset-allowed) and [Maximum Offset Allowed](#maximum-offset-allowed).
+### CanAttachmentBeOffset
+This function returns true if an offset can be applied (if [Minimum Offset Allowed](#minimum-offset-allowed) and [Maximum Offset Allowed](#maximum-offset-allowed) are not equal).
+### GetAttachOffsetTransform
+This function returns the offset world transform of the attachment (where the [Attach To Socket](#attach-to-socket) with the offset applied).
+### GetAttachTransform
+This function returns the world transform of the attachment attach point (where the [Attach To Socket](#attach-to-socket) with the offset applied).
+### GetAttachStartTransform
+This function returns the start offset defined by [Minimum Offset Allowed](#minimum-offset-allowed) world transform of the attachment (where the [Attach To Socket](#attach-to-socket) with the [Minimum Offset Allowed](#minimum-offset-allowed) applied).
+### GetAttachEndTransform
+This function returns the start offset defined by [Maximum Offset Allowed](#maximum-offset-allowed) world transform of the attachment (where the [Attach To Socket](#attach-to-socket) with the [Maximum Offset Allowed](#maximum-offset-allowed) applied).
+### GetAttachSnapPoints
+This function returns an array of all the possible snap points defined by the range of [Minimum Offset Allowed](#minimum-offset-allowed) and [Maximum Offset Allowed](#maximum-offset-allowed) spaced by [Offset Snap Distance](#offset-snap-distance).
+
+## Getters
+### GetAttachToSocket
+This function returns the [Attach To Socket](#attach-to-socket).
+### GetComponentName
+This function returns the [Component Name](#component-name).
+### GetComponentImage
+This function returns the [Component Image](#component-image).
+### GetDefaultAttachment
+This function returns the [Default Attachment](#default-attachment).
+### GetAttachToMesh
+This function returns the [Attach To Mesh Name](#attach-to-mesh-name).
+### GetAttachment
+This function returns the currently registered attachment.
+### GetAttachmentOffset
+This function returns the current attachment offset.
+### GetIsRequiredToFunction
+This function returns whether or not the attachment component is specified to be a required attachment to function.
+### GetOffsetSettings
+This function returns the [Offset Settings](#offset-settings).
+
+## Events
+### OnAttachmentAdded
+This event will fire each time a attachment is registered
+### OnAttachmentRemoved
+This event will fire each time the registered attachment is removed
+### OnAttachmentDestroyed
+This event will fire each time the registered attachment is destroyed
+### OnAttachmentChanged
+This event will fire each time the registered attachment is changed
+### OnOffsetChanged
+This event will fire each time the Attachment Offset is changed.
