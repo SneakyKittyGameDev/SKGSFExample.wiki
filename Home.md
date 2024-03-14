@@ -1,6 +1,9 @@
 # Overview
 This is an overview. I should probably have something here but I have yet to write it.
 
+##
+[Pawn/Character Setup](Setting up a new pawn)
+
 ### Module List:
 - SKGAnimGraphNodes
 - SKGAttachment
