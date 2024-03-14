@@ -15,7 +15,7 @@ This function will return all the attachment components currently cached in the 
 This function will return all the attachments (actors) cached in the manager.
 ### GetCompatibleAttachmentComponentsFromActor
 This function will pass out all compatible attachment components that are currently cached in the manager that are compatible with the passed in Actor. It will return true if at least one result is found.
-### GetCompatibleAttachmentComponentsFromActor
+### GetCompatibleAttachmentComponentsFromClass
 This function will pass out all compatible attachment components that are currently cached in the manager that are compatible with the passed in Actor Class. It will return true if at least one result is found.
 ### GetAttachmentComponentWithAttachment
 This function will return an attachment component that contains the passed in attachment.
