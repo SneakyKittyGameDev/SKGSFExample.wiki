@@ -15,13 +15,13 @@ Right click on the VB ik_hand_gun_parent bone and select Add Virtual Bone. For t
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/25a93681-dd2e-4cb6-a213-7542e925e132) \
 
 ### VB FirearmCollision
-This virtual bone can go anywhere on the upper body (spine_01 and down) and it will function the same. In the example I put it on spine_01. Right click on the spine_01 bone and select Add Virtual Bone. For the Target Bone, select spine_01. Name it VB FirearmCollision.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6cb16cd8-c181-4bbe-a06d-5083a85a0a64) \
+This virtual bone can go anywhere on the upper body (spine_01 and down) and it will function the same. In the example I put it on spine_01. Right click on the spine_01 bone and select Add Virtual Bone. For the Target Bone, select spine_01. Name it VB FirearmCollision.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6cb16cd8-c181-4bbe-a06d-5083a85a0a64)
 
 ### Camera Socket
-Right click on the head bone and select Add Socket. Name this socket anything you want as it can be set in the [SKGShooterPawnComponent Camera Attached Socket name](SKGShooterPawnComponent#camera-attached-socket). By default is it S_Camera.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/57caa19c-4c41-49a2-9d4a-b3819623ed2b) \\
-You will want to position this socket where you want. Some people want it in the middle of the eyes, some might want to favor the right eye. In the example I positioned it just in front of the right eye. Once positioned, this socket will need to be rotated. Go back to your pawn and attach the Camera Component to the Camera socket and you will see it it rotated incorrectly.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/76903e78-19f8-4c87-a98a-535dd70bbb7c) \
-Rotate the socket around until the camera is facing forwards and upright. If you are using the Unreal Engine mannequin or similar, you can just use these values for the sockets rotation: (Pitch=-0.000000,Yaw=89.999420,Roll=-90.000000) and the camera will be facing correctly.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/568af692-5705-4d61-9eb2-1dbbf0c480e2) \
+Right click on the head bone and select Add Socket. Name this socket anything you want as it can be set in the [SKGShooterPawnComponent Camera Attached Socket name](SKGShooterPawnComponent#camera-attached-socket). By default is it S_Camera.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/57caa19c-4c41-49a2-9d4a-b3819623ed2b)
+You will want to position this socket where you want. Some people want it in the middle of the eyes, some might want to favor the right eye. In the example I positioned it just in front of the right eye. Once positioned, this socket will need to be rotated. Go back to your pawn and attach the Camera Component to the Camera socket and you will see it it rotated incorrectly.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/76903e78-19f8-4c87-a98a-535dd70bbb7c)
+Rotate the socket around until the camera is facing forwards and upright. If you are using the Unreal Engine mannequin or similar, you can just use these values for the sockets rotation: (Pitch=-0.000000,Yaw=89.999420,Roll=-90.000000) and the camera will be facing correctly.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/568af692-5705-4d61-9eb2-1dbbf0c480e2)
