@@ -49,3 +49,4 @@ Open your Anim Layer and go to Class Settings at the top, then under Implemented
 Now under our Animation Layers on the left hand side, we have a new Animation Layers option called SKGSFProcedurals which is the Anim Layer we added in the Anim Layer Interface. Double click to open. This is where we will add all our procedural anim graph logic from the example.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/797e611b-332a-4d73-8e34-40b26645aee7)
 
+WRITE UP FOR USE MAIN INSTANCE MONTAGE EVALUATION DATA HERE
