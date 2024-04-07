@@ -35,6 +35,17 @@ After making changes to your blend mask, make sure to hit Compile on your animbp
 
 
 # Animbp Overview
-By default in the example project, the animbp uses a linked anim layer. If you are unsure what a linked anim layer was I recommend researching them as they are quite useful and you might want to use them for parts of your own system. The linked anim layer for the example runs all of the procedural logic. So the flow goes like this: You have your base animation such as an idle animation, this gets passed into the linked anim layer. The linked anim layer performs the procedural steps. The output of the linked anim layer then gets split into a layered blend per bone that separates the upper and lower body (for locomotion). Finally IK is applied, so ik_hand_gun copies the VB ik_hand_gun bone and hand_r and hand_l use two bone IK to move to the ik_hand_r and ik_hand_l bones so the hands are in the correct place.
+By default in the example project, the AnimBP uses a linked Anim Layer. If you are unsure what a linked Anim Layer was I recommend researching them as they are quite useful and you might want to use them for parts of your own system. The linked Anim Layer for the example runs all of the procedural logic. So the flow goes like this: You have your base animation such as an idle animation, this gets passed into the linked Anim Layer. The linked Anim Layer performs the procedural steps. The output of the linked Anim Layer then gets split into a layered blend per bone that separates the upper and lower body (for locomotion). Finally IK is applied, so ik_hand_gun copies the VB ik_hand_gun bone and hand_r and hand_l use two bone IK to move to the ik_hand_r and ik_hand_l bones so the hands are in the correct place. If you do not want to create the below Anim Layer and AnimBP from scratch, you can always retarget.
 
 # Anim Layer Interface
+Create a new anim layer interface and add a new Animation Layer to it. The example content calls it ALI_SKGSFExample so we will use the same name for simplicity of using the example project as a reference. In the example this layer is called SKGSFProcedurals so we will use that name.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/b434a6dd-1616-4eec-b407-bddd50de09f4)
+
+# Anim Layer
+Create a new Anim Layer. Right click and hover over Animation, and select Animation Blueprint. For the Specific Skeleton, select the skeleton you want to use. For the Parent Class, select SKGShooterFrameworkAnimInstance. This is the Anim Instance that will drive the Anim Layers logic.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/cab65421-aea4-42c0-bd2b-2cf5e057595f)
+Open your Anim Layer and go to Class Settings at the top, then under Implemented Interfaces hit Add and select the ALI SKGSFExample.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/e6a1f7c4-46d5-4ef4-acb5-fb77484cf2a2)
+Now under our Animation Layers on the left hand side, we have a new Animation Layers option called SKGSFProcedurals which is the Anim Layer we added in the Anim Layer Interface. Double click to open. This is where we will add all our procedural anim graph logic from the example.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/797e611b-332a-4d73-8e34-40b26645aee7)
+
