@@ -25,3 +25,16 @@ You will want to position this socket where you want. Some people want it in the
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/76903e78-19f8-4c87-a98a-535dd70bbb7c)
 Rotate the socket around until the camera is facing forwards and upright. If you are using the Unreal Engine mannequin or similar, you can just use these values for the sockets rotation: (Pitch=-0.000000,Yaw=89.999420,Roll=-90.000000) and the camera will be facing correctly.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/568af692-5705-4d61-9eb2-1dbbf0c480e2)
+
+### Blend Mask
+By default the example uses a blend mask to use with layered blend per bone rather than using the filters. To create a blend mask, go to your skeleton, click the COG wheel, then hover over Blend Profiles and select Add Blend Mask. We will name this blend mask ik_hand_gun.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2f50fd46-3eab-4114-a547-f40800c6d2ae)
+What we want is all parts that will be for the upper body (including ik_hand_X bones) to be at a value of 1, and the lower body at a value of 0. Take ik_hand_root and put its value to 1.0, then right click and click Recursively Set Blend Scales To 1. Do the same thing on spine_01 and you are done and can save.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a910daeb-a1a8-4f6f-8554-df3871b6328c)
+After making changes to your blend mask, make sure to hit Compile on your animbp as it does not seem to reflect changes on the fly.
+
+
+# Animbp Overview
+By default in the example project, the animbp uses a linked anim layer. If you are unsure what a linked anim layer was I recommend researching them as they are quite useful and you might want to use them for parts of your own system. The linked anim layer for the example runs all of the procedural logic. So the flow goes like this: You have your base animation such as an idle animation, this gets passed into the linked anim layer. The linked anim layer performs the procedural steps. The output of the linked anim layer then gets split into a layered blend per bone that separates the upper and lower body (for locomotion). Finally IK is applied, so ik_hand_gun copies the VB ik_hand_gun bone and hand_r and hand_l use two bone IK to move to the ik_hand_r and ik_hand_l bones so the hands are in the correct place.
+
+# Anim Layer Interface
