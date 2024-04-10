@@ -79,4 +79,6 @@ For now we will set it up as simple as possible using the [above IK nodes](#add-
 #### Adjust Joint Target Location
 Now that we have a basic setup and our IK is configured, we will want to adjust our Joint Target Location. We will start with the right hand so select the first Two Bone IK node for hand_r and select the join target (it is visible and likely around your shoulder)\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2239102b-f80e-4f97-aaa7-58a9d9d6b793)
-Typically we will want this location to be down, to the side, and back. Here is the value I'm using in the example project for hand_r that you can copy/paste: (X=-31.830163,Y=83.032387,Z=-15.502627). Repeat the same thing for the second Two Bone IK node for hand_l and plug in these values as a good starting point: (X=-2.987916,Y=-82.034790,Z=20.655229)
+Typically we will want this location to be down, to the side, and back. Here is the value I'm using in the example project for hand_r that you can copy/paste: (X=-31.830163,Y=83.032387,Z=-15.502627). Repeat the same thing for the second Two Bone IK node for hand_l and plug in these values as a good starting point: (X=-2.987916,Y=-82.034790,Z=20.655229)\
+This will get you into a position similar to this.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/5b5e43db-b194-4b9e-be8b-d852844a4b50)\
