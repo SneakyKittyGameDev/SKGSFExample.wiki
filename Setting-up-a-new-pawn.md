@@ -76,9 +76,15 @@ The second Two Bone IK node is the same as the first but for the left side. We w
 For now we will set it up as simple as possible using the [above IK nodes](#add-final-ik-nodes). We will place down our idle animation (this is the idle animation of simply holding an M4), that will be plugged into our SKGSFProcedurals Animation Layer, that will be plugged into a Copy Bone node, that will be plugged into a Two Bone IK node, that will be plugged into another Two Bone IK node, and that will be plugged into the output pose. So 5 nodes in total (minus the space conversion nodes).\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/436ea59d-0872-461c-aee1-75907083af99)
 
-#### Adjust Joint Target Location
+### Adjust Joint Target Location
 Now that we have a basic setup and our IK is configured, we will want to adjust our Joint Target Location. We will start with the right hand so select the first Two Bone IK node for hand_r and select the join target (it is visible and likely around your shoulder)\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2239102b-f80e-4f97-aaa7-58a9d9d6b793)
 Typically we will want this location to be down, to the side, and back. Here is the value I'm using in the example project for hand_r that you can copy/paste: (X=-31.830163,Y=83.032387,Z=-15.502627). Repeat the same thing for the second Two Bone IK node for hand_l and plug in these values as a good starting point: (X=-2.987916,Y=-82.034790,Z=20.655229)\
 This will get you into a position similar to this.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/5b5e43db-b194-4b9e-be8b-d852844a4b50)\
+
+### Upper/Lower body split
+Commonly you will see people split the upper and lower body from each other. For example, you likely want locomotion to drive your lower body while having the animation of holding a firearm or some other object driving the upper body. To do this we are going to use the [blend mask we made](#blend-mask). Create a Layered blend per bone node, set the Blend Mode to Blend Mask, then select the ik_hand_gun blend mask we created. Now enable Mesh Space Rotation Blend. In the example project I have a simple blend space for the locomotion that is driven by speed and direction. These are quite easy to make following tutorials on youtube, but if you want you can grab a simple one from the Third Person Example Template provided by Epic with Unreal Engine. What we are going to do is plug our locomotion into Base Pose, this is for the lower body. Then we will plug in our SKGSFProcedurals Anim Layer to Blend Poses 0 which is the upper body like this:\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6de7a4b1-864e-4ec4-ba67-97839cee6816)\
+Now as you move your lower body will perform the locomotion. For example this is me walking forwards and to the right
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/c906a6e9-d965-4842-bc79-c97d1806aac5)
