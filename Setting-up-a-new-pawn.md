@@ -57,7 +57,7 @@ The linked anim layer greatly simplifies and declutters the main AnimBP making i
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/0e0360d9-abf7-4bee-9168-2b97b3b8206a)\
 Following the naming of the example project, we will name this SKGSFProcedurals.\
 Now in order to set our Animation Layer to the layer we want, we need to include our [Anim Layer Interface](#anim-layer-interface). Click on Class Settings and scroll down to Implemented Interfaces, click Add and select our ALI SKGSFExample like so.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/30382b8b-5777-4c5a-bcc2-5990808be512)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/30382b8b-5777-4c5a-bcc2-5990808be512)\
 Now we can drag/drop it into our AnimGraph like so for use.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/19ec4a8e-d273-473c-87c2-604a991163db)\
 
@@ -66,9 +66,9 @@ Go ahead and add a Copy Bone node, and two Two Bone IK nodes.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/4ccb60ce-0108-4bdd-a5d3-2f7543990d2c)
 #### Copy Bone
 This node is used to position our ik_hand_gun bone in place from the procedurals. We want the Source Bone to be the VB ik_hand_gun and the Target Bone to be ik_hand_gun, and we want Copy Translation and Copy Rotation to be true\
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/507889b2-04f4-4830-ba44-be4f601f5952)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/507889b2-04f4-4830-ba44-be4f601f5952)\
 For the first Two Bone IK node we want the IKBone to be hand_r. We want to set Effector Location Space to Bone Space, enable Take Rotation From Effector Space, and we want our Effector Target to be ik_hand_r. Moving down we want our Joint Target Location Space to be in Bone Space, and the Join Target to be upperarm_r.\
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/94b62d62-3969-427e-b3ab-e4a15d11e1e5)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/94b62d62-3969-427e-b3ab-e4a15d11e1e5)\
 The second Two Bone IK node is the same as the first but for the left side. We want the IKBone to be hand_l. We want to set Effector Location Space to Bone Space, enable Take Rotation From Effector Space, and we want our Effector Target to be ik_hand_l. Moving down we want our Joint Target Location Space to be in Bone Space, and the Join Target to be upperarm_l.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/7780ee00-644b-4151-924c-e40746aac7ab)
 
