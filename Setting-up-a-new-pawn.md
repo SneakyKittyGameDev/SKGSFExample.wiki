@@ -72,9 +72,15 @@ For the first Two Bone IK node we want the IKBone to be hand_r. We want to set E
 The second Two Bone IK node is the same as the first but for the left side. We want the IKBone to be hand_l. We want to set Effector Location Space to Bone Space, enable Take Rotation From Effector Space, and we want our Effector Target to be ik_hand_l. Moving down we want our Joint Target Location Space to be in Bone Space, and the Join Target to be upperarm_l.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/7780ee00-644b-4151-924c-e40746aac7ab)
 
-### Simplest Setup
+### Hooking Up
 For now we will set it up as simple as possible using the [above IK nodes](#add-final-ik-nodes). We will place down our idle animation (this is the idle animation of simply holding an M4), that will be plugged into our SKGSFProcedurals Animation Layer, that will be plugged into a Copy Bone node, that will be plugged into a Two Bone IK node, that will be plugged into another Two Bone IK node, and that will be plugged into the output pose. So 5 nodes in total (minus the space conversion nodes).\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/436ea59d-0872-461c-aee1-75907083af99)
+
+### Linking the Anim Layer
+Linking must be performed, if it is not done then the SKGSFProcedurals Animation Layer will not run. There are two ways to do this. If you want this running from the start (basically when the pawn is spawned) I recommend setting my component to auto enable/link for you. To do this go to your pawn and select the SKGShooterPawn component. Under the Initialize cateogry in the details panel you will see Linked Anim Layer Class. Set this to the [Anim Layer BP](#anim-layer) you made. Then ensure Auto Setup Linked Anim Layer is enabled like so.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/45133aeb-0461-440a-8034-5bc1788488ec)\
+The other option is to do it later manually. I have functions you can call to perform this. First you will want to make sure Auto Setup Linked Anim Layer is disabled so it does not try to auto apply it, then you will want to ensure that the Linked Anim Layer Class is set. Now from the SKGShooterPawnComponent you can call LinkAnimLayerClass or LinkAnimLayerClassByInstance. LinkAnimLayerClass will apply the Linked Anim Layer to the appropriate meshes for you while LinkAnimLayerClassByInstance is for if you want more manual control over which Anim Instance gets the LinkedAnimLayer applied to. Likewise there are Unlink functions as well.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/dae310cf-9b58-4629-aec5-b6ff531eef01)
 
 ### Adjust Joint Target Location
 Now that we have a basic setup and our IK is configured, we will want to adjust our Joint Target Location. We will start with the right hand so select the first Two Bone IK node for hand_r and select the join target (it is visible and likely around your shoulder)\
