@@ -46,7 +46,37 @@ Create a new Anim Layer. Right click and hover over Animation, and select Animat
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/cab65421-aea4-42c0-bd2b-2cf5e057595f)
 Open your Anim Layer and go to Class Settings at the top, then under Implemented Interfaces hit Add and select the ALI SKGSFExample.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/e6a1f7c4-46d5-4ef4-acb5-fb77484cf2a2)
-Now under our Animation Layers on the left hand side, we have a new Animation Layers option called SKGSFProcedurals which is the Anim Layer we added in the Anim Layer Interface. Double click to open. This is where we will add all our procedural anim graph logic from the example.
+Now under our Animation Layers on the left hand side, we have a new Animation Layers option called SKGSFProcedurals which is the Anim Layer we added in the Anim Layer Interface. Double click to open. This is where we will add all our procedural anim graph logic from the example which can be copied/pasted in.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/797e611b-332a-4d73-8e34-40b26645aee7)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2f1c6162-f3c6-42ae-8dbe-78a506be6227)
+Lastly for this anim layer, we want to make sure Use Main Instance Montage Evaluation Data is enabled. This montages played on the main anim instance to be performed on the linked anim layer as well. Click Class Defaults and enable Use Main Instance Montage Evaluation Data at the bottom.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/437eba46-cdf0-48cd-887a-8c089619dba4)
 
-WRITE UP FOR USE MAIN INSTANCE MONTAGE EVALUATION DATA HERE
+# Main AnimBP
+The linked anim layer greatly simplifies and declutters the main AnimBP making it much less intimidating and easier to work in. What we want to do is create a Animation Layer in our AnimBP by clicking the + next to ANIMATION LAYERS.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/0e0360d9-abf7-4bee-9168-2b97b3b8206a)\
+Following the naming of the example project, we will name this SKGSFProcedurals.\
+Now in order to set our Animation Layer to the layer we want, we need to include our [Anim Layer Interface](#anim-layer-interface). Click on Class Settings and scroll down to Implemented Interfaces, click Add and select our ALI SKGSFExample like so.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/30382b8b-5777-4c5a-bcc2-5990808be512)
+Now we can drag/drop it into our AnimGraph like so for use.
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/19ec4a8e-d273-473c-87c2-604a991163db)\
+
+## Add Final IK Nodes
+Go ahead and add a Copy Bone node, and two Two Bone IK nodes.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/4ccb60ce-0108-4bdd-a5d3-2f7543990d2c)
+#### Copy Bone
+This node is used to position our ik_hand_gun bone in place from the procedurals. We want the Source Bone to be the VB ik_hand_gun and the Target Bone to be ik_hand_gun, and we want Copy Translation and Copy Rotation to be true\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/507889b2-04f4-4830-ba44-be4f601f5952)
+For the first Two Bone IK node we want the IKBone to be hand_r. We want to set Effector Location Space to Bone Space, enable Take Rotation From Effector Space, and we want our Effector Target to be ik_hand_r. Moving down we want our Joint Target Location Space to be in Bone Space, and the Join Target to be upperarm_r.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/94b62d62-3969-427e-b3ab-e4a15d11e1e5)
+The second Two Bone IK node is the same as the first but for the left side. We want the IKBone to be hand_l. We want to set Effector Location Space to Bone Space, enable Take Rotation From Effector Space, and we want our Effector Target to be ik_hand_l. Moving down we want our Joint Target Location Space to be in Bone Space, and the Join Target to be upperarm_l.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/7780ee00-644b-4151-924c-e40746aac7ab)
+
+### Simplest Setup
+For now we will set it up as simple as possible using the [above IK nodes](#add-final-ik-nodes). We will place down our idle animation (this is the idle animation of simply holding an M4), that will be plugged into our SKGSFProcedurals Animation Layer, that will be plugged into a Copy Bone node, that will be plugged into a Two Bone IK node, that will be plugged into another Two Bone IK node, and that will be plugged into the output pose. So 5 nodes in total (minus the space conversion nodes).\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/436ea59d-0872-461c-aee1-75907083af99)
+
+#### Adjust Joint Target Location
+Now that we have a basic setup and our IK is configured, we will want to adjust our Joint Target Location. We will start with the right hand so select the first Two Bone IK node for hand_r and select the join target (it is visible and likely around your shoulder)\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2239102b-f80e-4f97-aaa7-58a9d9d6b793)
+Typically we will want this location to be down, to the side, and back. Here is the value I'm using in the example project for hand_r that you can copy/paste: (X=-31.830163,Y=83.032387,Z=-15.502627). Repeat the same thing for the second Two Bone IK node for hand_l and plug in these values as a good starting point: (X=-2.987916,Y=-82.034790,Z=20.655229)
