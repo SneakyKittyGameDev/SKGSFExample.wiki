@@ -16,7 +16,7 @@ First lets create our Gameplay Tag that defines this pose. I recommend making us
 Once created, go to your Project Settings, Select GameplayTags, then under the Gameplay Tag Table List add a new element and select the datatable you just created. Now that it is all configured, lets create our tag. Open up your datatable and add a new tag. We will call this one ProceduralPose.LookAtChamber.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/78ad6231-8d27-462b-aa4f-7d9dd10338d3)
 
-### Creating the Curve
+### Creating the To Curve
 To Create the curve we want to right click in our Content Browser and go to Miscellaneous, Curve, then select CurveVector. Lets duplicate this 4 times so we have 4 total curves and name them C_LookAtChamberLocation, C_LookAtChamberRotation, C_LookAtChamberLocationReturn, C_LookAtChamberRotationReturn. Now lets figure out some values. Press Play and equip your firearm you want this pose to be for and press Tab to open the Pose Customization Widget. From here you can start tweaking your values by entering them in the text box at the top. I ended up with -5, 7, and 8 for the location, -55, 30, and -45 for the rotation. These will be my end point for the location/rotation curve. Note that this assume using a Y forward firearm. Firearms using X forward may need to have that rotation difference accounted for.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a34f7f87-720c-4b37-96e7-63e2d1c03bde)\
 Open up the C_LookAtChamberLocation curve and keyframe the XYZ at frame 0 with a value of 0, then move over to somewhere around frame 12 and add keyframes for XYZ with X: -5, Y: 7, Z: 8. Now do the same thing for C_LookAtChamberRotation except this is a touch different. X: -45, Y: 30, Z: -55. Here is an example of the Location curve.\
@@ -35,3 +35,6 @@ If using the example project, you can go to the BP_SKGSFExamplePawn and go to th
 ### Tweaking the settings
 Now that we have our pose setup and working, I noticed it is quite slow to go into the pose so lets increase the speed. This is what the Play Rate setting is for so lets go to our To Curve and increase the Play Rate to 22. This is the value I settled on after tinkering a bit and felt good. Now we have the problem of the curve just being linear lines. To start lets select our starting point and set it to Cubic Interpolation for both the Location and Rotation curves. From here you will want to start tweaking the middle, adding some additional keyframes and adjusting as you see fit. Think of it almost like working in the curve editor of blender if your familiar.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/73f4f933-6274-4f98-b81a-f21aa14b98cc)
+
+### Creating the From Curve
+The from curve is quite simple. Since we have the To Curve already, we already know our values to start from. Instead of going from 0 to X, we go from X to 0. So on frame 0, set your Location and Rotation Return Curves to equal that of your last frame of the To Curves.
