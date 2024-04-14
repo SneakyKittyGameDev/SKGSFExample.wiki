@@ -9,3 +9,9 @@ The pose settings have two sets of curves. The To Curve and the From Curve. The 
 
 # Creating a New Pose
 Here we will create a new pose from scratch.
+
+### Creating the Gameplay Tag
+First lets create our Gameplay Tag that defines this pose. I recommend making use of datatables to help organize your tags. The Example Project has a datatable called GDT_ProceduralPoseTags and I will use that for this example. If you want to create your own, create a new data table and when prompted for which structure to use, select GameplayTagTableRow.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/0568e5ae-ae77-4e2c-b0ba-1c3018c330e2)
+Once created, go to your Project Settings, Select GameplayTags, then under the Gameplay Tag Table List add a new element and select the datatable you just created. Now that it is all configured, lets create our tag. Open up your datatable and add a new tag. We will call this one ProceduralPose.LookAtChamber. The idea here is I want to simply rotate the firearm to look at the chamber and when I'm done, have it go back to normal.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/78ad6231-8d27-462b-aa4f-7d9dd10338d3)
