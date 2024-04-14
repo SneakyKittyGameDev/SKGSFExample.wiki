@@ -17,8 +17,9 @@ Once created, go to your Project Settings, Select GameplayTags, then under the G
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/78ad6231-8d27-462b-aa4f-7d9dd10338d3)
 
 ### Creating the Curve
-To Create the curve we want to right click in our Content Browser and go to Miscellaneous, Curve, then select CurveVector. Lets duplicate this 4 times so we have 4 total curves and name them C_LookAtChamberLocation, C_LookAtChamberRotation, C_LookAtChamberLocationReturn, C_LookAtChamberRotationReturn. Now lets figure out some values. Press Play and equip your firearm you want this pose to be for and press Tab to open the Pose Customization Widget. From here you can start tweaking your values by entering them in the text box at the top. I ended up with -5, 7, and 8 for the location, -55, 40, and -45 for the rotation. These will be my end point for the location/rotation curve. Open up the C_LookAtChamberLocation curve and keyframe the XYZ at frame 0 with a value of 0.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a34f7f87-720c-4b37-96e7-63e2d1c03bde)
+To Create the curve we want to right click in our Content Browser and go to Miscellaneous, Curve, then select CurveVector. Lets duplicate this 4 times so we have 4 total curves and name them C_LookAtChamberLocation, C_LookAtChamberRotation, C_LookAtChamberLocationReturn, C_LookAtChamberRotationReturn. Now lets figure out some values. Press Play and equip your firearm you want this pose to be for and press Tab to open the Pose Customization Widget. From here you can start tweaking your values by entering them in the text box at the top. I ended up with -5, 7, and 8 for the location, -55, 30, and -45 for the rotation. These will be my end point for the location/rotation curve.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a34f7f87-720c-4b37-96e7-63e2d1c03bde)\
+Open up the C_LookAtChamberLocation curve and keyframe the XYZ at frame 0 with a value of 0.
 
 
 ### Configure The Pose Setting
