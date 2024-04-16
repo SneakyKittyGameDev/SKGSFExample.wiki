@@ -37,4 +37,6 @@ Now that we have our pose setup and working, I noticed it is quite slow to go in
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/73f4f933-6274-4f98-b81a-f21aa14b98cc)
 
 ### Creating the From Curve
-The from curve is quite simple. Since we have the To Curve already, we already know our values to start from. Instead of going from 0 to X, we go from X to 0. So on frame 0, set your Location and Rotation Return Curves to equal that of your last frame of the To Curves. From there it's a matter of repeating the above by configuring and tweaking the settings how you wish as well as altering the inbetween for the curves.
+The from curve is quite simple. Since we have the To Curve already, we already know our values to start from. Instead of going from 0 to X, we go from X to 0. So on frame 0, set your Location and Rotation Return Curves to equal that of your last frame of the To Curves. The easiest way to do this as I'm unsure if you can copy/paste keys to another curve would be to duplicate your graph and swap the start and end values like this.\
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/4a4c7017-fec8-432c-ac0f-67eb291843ce)\
+You will want to do this for both the location and rotation.
