@@ -1,5 +1,8 @@
 Both the Pawn and Character class are supported so you can utilize this plugin with the General Movement Component. For this writing I will refer to characters/pawns as just pawn. When I say pawn I'm referring to both.
 
+# Order Of Operations
+What I mean by order of operations is the order in which the anim graph is laid out. There is an issue regarding the blend masks with the ik_hand_gun bone and splitting the upper/lower body. The issue is when all the procedurals were being performed via ik_hand_x bones everything worked just fine until you would split the upper and lower body. Even though the blend mask was set up so the lower body ignored the ik_hand_X bones it would still influence them giving a bad result. The solution was to use virtual bones on the head and apply the procedurals to those and then after the upper/lower body split, copy ik_hand_gun to the virtual bone. The order in which this is corrected is to apply all the procedurals to the virtual bones, perform the upper/lower body split, then apply the IK to the ik_hand_X bones.
+
 # Components
 To begin, you will want to add a [SKGShooterPawnComponent](SKGShooterPawnComponent) to your pawn. This component acts as the main interaction point between you and the rest of the systems. Follow the setup on the [SKGShooterPawnComponent](SKGShooterPawnComponent) page to configure it with your pawn.
 
