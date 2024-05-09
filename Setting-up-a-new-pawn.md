@@ -31,4 +31,6 @@ By default the example uses a blend mask to use with layered blend per bone rath
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2f50fd46-3eab-4114-a547-f40800c6d2ae)
 What we want is all parts that will be for the upper body (including ik_hand_X bones) to be at a value of 1, and the lower body at a value of 0. Take ik_hand_root and put its value to 1.0, then right click and click Recursively Set Blend Scales To 1. Do the same thing on spine_01 and you are done and can save.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a910daeb-a1a8-4f6f-8554-df3871b6328c)
-After making changes to your blend mask, make sure to hit Compile on your animbp as it does not seem to reflect changes on the fly.
+After making changes to your blend mask, make sure to hit Compile on your animbp as it does not seem to reflect changes on the fly.\\
+
+Now that the skeleton is complete, you can move onto setting up your (animbp and anim layer here)[#Animation-Blueprint-%7C-Animation-Layer].
