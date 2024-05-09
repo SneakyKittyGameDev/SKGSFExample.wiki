@@ -33,4 +33,4 @@ What we want is all parts that will be for the upper body (including ik_hand_X b
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a910daeb-a1a8-4f6f-8554-df3871b6328c)
 After making changes to your blend mask, make sure to hit Compile on your animbp as it does not seem to reflect changes on the fly.\\
 
-Now that the skeleton is complete, you can move onto setting up your [animbp and anim layer here](#Animation-Blueprint-%7C-Animation-Layer).
+Now that the skeleton is complete, you can move onto setting up your [animbp and anim layer here](Animation-Blueprint-%7C-Animation-Layer).
