@@ -18,4 +18,13 @@ Before ![image](https://github.com/user-attachments/assets/d5ad0c9f-09a5-4fb6-a6
 After ![image](https://github.com/user-attachments/assets/ea16e013-0ddb-470f-b188-9dcd348cc552)
 
 ## Non additive animations
-In Progress
+If you do not want to use additive animations, there are just some small changes to be made.
+
+### Montage
+In the montage I created a new slot for the sake of this example called DocExample and set the reload montage to utilize it.\
+![image](https://github.com/user-attachments/assets/6aa81e04-3c3f-4efe-8703-d0026d1c7a92)\
+
+### AnimBP
+WORK IN PROGRESS
+In the animbp we are going to want to make a new slot of DocExample (use your slot here) and position it before the procedural layer like so\
+![image](https://github.com/user-attachments/assets/71f4562e-ede2-4fd6-a548-be82ed7792cf)\
