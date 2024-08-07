@@ -12,8 +12,7 @@ Now your animation is additive and you can setup your montage.
 
 ## Setting up your montage
 In your montage with the additive animation, you will notice the animation preview looks wonky and broken. You will want to scroll down to Additive Settings in the Asset Details. You will want to set this to your idle animation.\
-![image](https://github.com/user-attachments/assets/3becc6ef-5f88-4502-b7b3-148497df6e53)
+![image](https://github.com/user-attachments/assets/3becc6ef-5f88-4502-b7b3-148497df6e53)\
 This will let your animation preview look normal.
 Before ![image](https://github.com/user-attachments/assets/d5ad0c9f-09a5-4fb6-a684-15af0787034a)\
 After ![image](https://github.com/user-attachments/assets/ea16e013-0ddb-470f-b188-9dcd348cc552)
-
