@@ -5,4 +5,6 @@ I would recommend looking up Additive Animations in unreal engine if you are unf
 
 ## Setting up your animation to be additive
 In this example we are going to use a reload animation. Feel free to use the example project's A_Manny_M4_Reload animation as a reference. Load up your animation (not montage) and scroll down until you see the Additive Settings category. From there you want to set the Additive Anim Type to Mesh Space, then for Base Pose Type you will want to decide which you want to use. What I recommend as a starting point is using the first frame of your idle animation, or your reload. The easiest setup is to use the Frame from this animation option and for Ref Frame Index using 0. This will make it use the first frame of the reload animation as it's starting point with everything else being played on top of that.\
-The other route is to use Selected animation frame for the Base Pose Type
+![image](https://github.com/user-attachments/assets/4906d3ba-bd5d-4d63-b6c2-aca49b71e94e)\
+The other route is to use Selected animation frame for the Base Pose Type, then set the animation as your idle pose at frame 0\
+![image](https://github.com/user-attachments/assets/de15f228-cd2b-452a-a2c5-477cf811899b)
