@@ -10,7 +10,7 @@ The other route is to use Selected animation frame for the Base Pose Type, then 
 ![image](https://github.com/user-attachments/assets/de15f228-cd2b-452a-a2c5-477cf811899b)\
 Now your animation is additive and you can setup your montage.
 
-###Setting up your montage
+### Setting up your montage
 In your montage with the additive animation, you will notice the animation preview looks wonky and broken. You will want to scroll down to Additive Settings in the Asset Details. You will want to set this to your idle animation.\
 ![image](https://github.com/user-attachments/assets/3becc6ef-5f88-4502-b7b3-148497df6e53)\
 This will let your animation preview look normal.
