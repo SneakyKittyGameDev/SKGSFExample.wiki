@@ -15,7 +15,7 @@ Right click on the VB ik_hand_gun_parent bone and select Add Virtual Bone. For t
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/25a93681-dd2e-4cb6-a213-7542e925e132)
 
 ### VB FirearmCollision
-This virtual bone can go anywhere on the upper body that the blend mask will set as a value of 1.0. I recommend putting this as ik_hand_root. Right click on the ik_hand_root bone and select Add Virtual Bone. For the Target Bone, select ik_hand_root. Name it FirearmCollision.\
+This virtual bone can go anywhere on the upper body that the blend mask will set as a value of 1.0. I recommend putting this on the head as well. Right click on the head bone and select Add Virtual Bone. For the Target Bone, select ik_hand_root or root, it does not matter here. Name it FirearmCollision.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6cb16cd8-c181-4bbe-a06d-5083a85a0a64)
 
 ### Camera Socket
