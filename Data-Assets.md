@@ -75,10 +75,35 @@ Location and Rotation settings are the same, one is for held actor location move
 - RightHandIKPose: Same as the above but used when we are in left hand dominate (left handed) mode.
 
 ### SKGPDAProceduralOffsets
-
+<img width="687" height="550" alt="image" src="https://github.com/user-attachments/assets/6068277f-18f0-48c5-894b-143f079a8dd5" /><br>
+- First/ThirdPersonBasePoseOffset: This affects the base pose so you can modify your idle position and everything without needing to adjust your animations. I do recommend not doing this and instead doing it by correcting your animations.
+- ThirdPersonRightHandedAimingOffset: This offset is for when you are aiming. If you are watching someone else aim with no offset, the optic will align directly in front of the camera which is likely in the center of your characters head. This lets you see the person aiming with an offset instead so you can bring the firearm over to the shoulder.
+- ThirdPersonLeftHandedAimingOffset: Same as the above but used when you are in left hand dominant mode.
 
 ### SKGPDAProceduralPoseSettings
+<img width="621" height="1151" alt="image" src="https://github.com/user-attachments/assets/85461046-fd5d-4781-a3d0-e4fbd336b85c" /><br>
+- See the section.
+- LocationCurve: This is the curve that manipulates the location of the held actor.
+- RotationCurve: This is the curve that manipulates the rotation of the held actor.
+- PlayRate: This is how fast it will move through the curve. Higher = faster.
+- CurveEndTime: This is the last frame that contains a key in either the location or rotation. If the location ends at frame 6, but rotation ends at frame 10, set this to 10.
+- CurveTag: This is the identifier for the pose. The above screenshot uses Poses.HighPort, so if you want to enter the HighPort pose, you pass in the tag Poses.HighPort to the PerformProceduralPose function off the SKGShooterPawnComponent.
+- Interpolate: This is whether or not you want to interpolate throughout the pose. This is useful for switching between poses partway between or starting and canceling a pose so it blends out.
+- InterpolateConstant: This just changes the interpolation type to a constant interp.
+- InterpolationTime: This is how many frames it will interpolate through before it stops (in the screenshot it's set to 5, meaning it will only interpolate for the first 5 frames).
+- InterpolationSpeed: This is how fast the interpolation rate is.
+- InterpolationSpeedMultiplier: TODO
 
 ### SKGPDARecoilSettings
+<img width="533" height="1099" alt="image" src="https://github.com/user-attachments/assets/0143a273-8ea5-49e5-a708-ef732d9bfcbe" /><br>
+- Recoil is driven by a curve, so control rotation will have a curve, location and rotation of the held actor will also have one. The Random variables are to add variation. For example with the RecoilRotation PitchRandom, it is between 2 and 5. This means each time you shoot, the muzzle will flip up a different amount.
 
 ### SKGPDARotationLagSettings
+<img width="677" height="602" alt="image" src="https://github.com/user-attachments/assets/07ff7b28-861d-4999-afcc-666d6e82ed8d" /><br>
+- These settings are performed via your rotation IE your mouse movement as you turn left/right/up/down.
+- bUseRotationLag: If false, rotation lag will not be used. Not setting the data asset also gives the same effect.
+- bUseSpringInterpolation: Whether or not to use spring interpolation.
+- MaxRotation: What is the max rotation in the Pitch/Yaw/Roll that the rotation lag can rotate to.
+- MaxLocation: Same as the above but for location.
+- RotationMultiplier: How much to increase the rotation amount by. Higher = more influence from your rotation.
+- LocationMultiplier: Same as the above but for location.
