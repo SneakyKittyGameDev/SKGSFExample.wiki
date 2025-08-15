@@ -4,6 +4,9 @@ The purpose of the implementation of data assets is to make adjustments easier, 
 ## Initialize Data Assets
 ### SKGPDAOffhandIKInitialize
 <img width="347" height="182" alt="image" src="https://github.com/user-attachments/assets/77a490ec-f3a2-4fcd-9a47-5af96694c85f" />
+- OffhandIKMeshName:
+- LeftHandIKSocketName: 
+- RightHandIKSocketName: 
 
 ### SKGPDAProceduralAnimInitialize
 
