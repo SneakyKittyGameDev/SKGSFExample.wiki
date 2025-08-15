@@ -50,19 +50,29 @@ These are the settings that apply when you cycle between aiming points. This can
 
 ### SKGPDAMovementLagSettings
 <img width="708" height="500" alt="image" src="https://github.com/user-attachments/assets/244cec9d-e446-4b6b-ac15-cbf34bd46e99" /><br>
-- bUseMovementLag: Whether or not we want to use movement lag. Can get the same affect by not setting this data asset.
+- bUseMovementLag: Whether or not we want to use movement lag. Can get the same effect by not setting this data asset.
 - bDisableForwardMovementLagWhenAiming: If true, the pitch of the firearm (up/down) will not happen when moving forward/backward when aiming.
 - bUseSpringInterpolation: If true, the movement lag will use spring interpolation, if false it will use normal interpolation (InterpSpeed).
-- ForwardBackwardNormalizedMax:
-- LeftRightNormalizedMax:
-- UpDownNormalizedMax:
-- ForwardBackwardMultiplier:
-- Multiplier:
-- InterpSpeed:
+- ForwardBackwardNormalizedMax: The smaller the value, the more the pitch of the firearm will change as you move forward/backward.
+- LeftRightNormalizedMax: Same as the above but with left/right movement and it affects the roll of the firearm.
+- UpDownNormalizedMax: Same as the above but with up/down movement such as crouching or jumping.
+- ForwardBackwardMultiplier: This is the multiplier for forward/backward movement. Setting it to a negative inverts the direction.
+- Multiplier: Same as the above for for the Pitch/Yaw/Roll.
+- InterpSpeed: This is the interpolation speed for when bUseSpringInterpolation is set to false.
 
 ### SKGPDAMovementSwaySettings
+<img width="520" height="462" alt="image" src="https://github.com/user-attachments/assets/fbca8093-3171-494e-b383-567af54df60f" /><br>
+Location and Rotation settings are the same, one is for held actor location movement, one is for held actor rotation.
+- bUseMovementSway: Whether or not we want to use movement sway. Can get the same effect by not setting this data asset.
+- Multiplier: This is how much to multiply the Curve's values by so you can get different amounts of movement from the same curves.
+- MultiplierInterpolationRate: You can control the multplier at runtime by calling SetMovementSwayMultiplier on the SKGShooterPawnComponent that your pawn has, likewise this can be reset to the default by calling ResetMovementSwayMultiplier. The MultiplierInterpolationRate is what lets the change in this multiplier be smooth.
+- Curve: This is the curve used for the XYZ.
+- InterpSpeed: This is for interpolating through the curve. Useful if you wish to switch curves at runtime to help blend it out.
 
 ### SKGPDAOffhandIKSettings
+<img width="406" height="211" alt="image" src="https://github.com/user-attachments/assets/8344d6bb-53fa-4c33-ace9-40a0ee8e208b" /><br>
+- LeftHandIKPose: This is the pose that will be applied to the left hand. For example, a handguard would have a handguard pose, a forward grip would have a forward grip pose. The active SKGOffhandIKComponent determines what grip pose is to be used.
+- RightHandIKPose: Same as the above but used when we are in left hand dominate (left handed) mode.
 
 ### SKGPDAProceduralOffsets
 
