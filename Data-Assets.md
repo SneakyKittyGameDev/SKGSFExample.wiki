@@ -32,10 +32,33 @@ The purpose of the implementation of data assets is to make adjustments easier, 
 - bCanAim: Whether or not this procedural anim component can be used to aim.
 
 ### SKGPDACycleAimingPointSettings
+<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/c9799145-d104-4424-8f2c-dc1d1a41d520" /><br>
+These are the settings that apply when you cycle between aiming points. This can be going to/from point aiming, to/from different optics, or to/from different aiming sockets on the same optic.
 
 ### SKGPDADeadzoneSettings
+<img width="443" height="325" alt="image" src="https://github.com/user-attachments/assets/ab4ee21a-d904-4e4b-97fa-a4e032f16cce" /><br>
+- bUseDeadzone: Whether or not to use deadzone. You can also not add this data asset and achieve the same effect.
+- PitchRate: This is the rate at which the deadzone pitch (up/down) will move in relation to your camera. Higher = faster.
+- YawRate: Same as the above but left/right.
+- PitchLimit: This is the limit of how high/low what your holding can move in relation to your camera. Higher = more.
+- YawLimit: Same as the above but left/right.
+- InterpolationSpeed: This is how fast what your holding will move to the new point. Higher = faster, lower = more smoothed out and slower.
+- bDisableDeadzoneWhileAiming: If true, deadzone will be disabled when aiming.
+- bAlwaysInterpolateBackToCenter: If true, deadzone will interpolate itself back to center when you are not moving your mouse.
+- InterpolateBackToCenterSpeed: This is the speed at which deadzone will be interpolating back to center. Higher = move to center faster.
+- DeadzoneAimingDisableInterpolationSpeed: This is the same as the above, but only applies when bDisableDeadzoneWhenAiming is true. When you aim, this is the speed at which the aim point interpolates back to the center of the screen.
 
 ### SKGPDAMovementLagSettings
+<img width="708" height="500" alt="image" src="https://github.com/user-attachments/assets/244cec9d-e446-4b6b-ac15-cbf34bd46e99" /><br>
+- bUseMovementLag: Whether or not we want to use movement lag. Can get the same affect by not setting this data asset.
+- bDisableForwardMovementLagWhenAiming: If true, the pitch of the firearm (up/down) will not happen when moving forward/backward when aiming.
+- bUseSpringInterpolation: If true, the movement lag will use spring interpolation, if false it will use normal interpolation (InterpSpeed).
+- ForwardBackwardNormalizedMax:
+- LeftRightNormalizedMax:
+- UpDownNormalizedMax:
+- ForwardBackwardMultiplier:
+- Multiplier:
+- InterpSpeed:
 
 ### SKGPDAMovementSwaySettings
 
