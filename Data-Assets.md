@@ -82,7 +82,7 @@ Location and Rotation settings are the same, one is for held actor location move
 
 ### SKGPDAProceduralPoseSettings
 <img width="621" height="1151" alt="image" src="https://github.com/user-attachments/assets/85461046-fd5d-4781-a3d0-e4fbd336b85c" /><br>
-- See the [Creating-a-custom-pose](Creating-a-custom-pose).
+- See the [Creating a custom pose page](Creating-a-custom-pose).
 - LocationCurve: This is the curve that manipulates the location of the held actor.
 - RotationCurve: This is the curve that manipulates the rotation of the held actor.
 - PlayRate: This is how fast it will move through the curve. Higher = faster.
