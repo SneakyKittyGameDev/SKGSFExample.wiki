@@ -121,5 +121,33 @@ Location and Rotation settings are the same, one is for held actor location move
 - bUseMuzzleTemperatureSystem: If true, when you call ShotPerformed on the SKGFirearmComponent or a specific SKGMuzzleComponent, it will accumulate temperature each shot as well as cool down.
 - MaxMuzzleTemperatureFahrenheit: Max temperature you want the muzzle to reach in Fahrenheit.
 - MuzzleStartGlowTemperature: This is the temperature you want the muzzle to reach for it to start to glow. This is intended to be hooked into the heat up material provided with the example project. See the suppressor for an example.
-- IncreaseMuzzleTemperatureAmountFahrenheit: How much the muzzle device should cool down each tick.
-- DecreaseMuzzleTemperatureAmountPerTick: 
+- IncreaseMuzzleTemperatureAmountFahrenheit: How much the muzzle device temperature should increase per shot.
+- DecreaseMuzzleTemperatureAmountPerTick: How much the muzzle device should cool down each tick.
+
+# Optic
+### SKGPDAOpticInitialize
+<img width="457" height="234" alt="image" src="https://github.com/user-attachments/assets/2b42de9d-56c1-4eac-a383-f90e3d228649" /><br>
+- OpticMeshName: Name of the mesh that contains the reticle.
+- OpticSceneCaptureComponentName: Name of the optional SKGOpticSceneCaptureComponent.
+- bIsMagnifier: Whether or not this optic is to be considered a magnifier. This is just a boolean you can fetch to make magnifier implementation easier.
+- GameplayTags: Just gameplay tags for the data asset, not used by default.
+
+### SKGPDAOpticReticleSettings
+<img width="556" height="502" alt="image" src="https://github.com/user-attachments/assets/3ad89930-64a3-4f42-8440-8a7473e89346" /><br>
+- ReticleMaterialIndex: This is the index that the reticle material should be applied to (on the optic mesh).
+- bSupportsNightVision: If true, it indicates that this optic can go into a night vision mode and switch to using the ReticleNightVisionBrightnessSettings for brightness.
+- ReticleMaterials: This is an array of materials that you can use in the reticle and cycle through, such as a red/green reticle.
+- UnAimedReticleMaterial: This is the material that will be used when you stop aiming with a magnified optic, such as swapping to one that is a reflective glass.
+- UnAimedCaptureDelay: How long after aiming will it take before the optic switches to the UnAimedReticleMaterial.
+- ReticleBrightnessSettings: Brightness settings for the reticle itself.
+- ReticleNightVisionBrightnessSettings: Same as the above but for when the optic is in night vision mode.
+- WeightedBlendables: These are post process materials, primarily for thermal use. If you look at the thermal optic in the example project, it has several of these that you can cycle through such as white hot, black hot, rainbow, etc.
+- EyeboxPositionSocket: This is the socket to be used for centering the eyebox. I recommend leaving this as the default S_Aim or whatever you call your aim socket as it is typically centered on the optic.
+
+### SKGPDAOpticMagnificationSettings
+<img width="492" height="419" alt="image" src="https://github.com/user-attachments/assets/d554e5cb-1234-4049-9016-8ba9b4f70623" /><br>
+
+
+### SKGPDAOpticZeroSettings
+<img width="359" height="364" alt="image" src="https://github.com/user-attachments/assets/b4e69ae4-2e3c-4a16-8b6e-4db4f69a9be2" /><br>
+
