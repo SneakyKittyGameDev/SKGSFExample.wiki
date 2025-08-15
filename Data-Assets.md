@@ -25,11 +25,11 @@ The purpose of the implementation of data assets is to make adjustments easier, 
 - ForwardAxis: This is the forward axis of the mesh you are using. Epic states that X is forward in the engine, but they produce content in their examples with Y forward meshes. The meshes provided in this example project are Y forward, so the Forward Axis is set to Y.
 - AimingDistance: This is the default aiming distance you want to use. For example, if this is on a firearm with a value of 8, the aim point will be 8 units in front of the root of the firearm (in the example m4, the root is at the pistol grip, so 8 units in front of that is how far away the firearm will be. This is hard to describe so I recommend playing around with it). If you add an optic with an AimingDistance of 5, this will be added to 13 units in front of the root.
 - bUseFixedAimingDistance: Following the above scenario, if you enabled this on your optic, then regardless of where the optic is on your firearm and whatever AimingDistance settings were set on the firearm, your optics aim socket will be 5 units in front of your camera (assuming AimingDistance is set to 5).
-- DefaultAimingSpeed:
--AllowCameraZoom:
-- CameraZoomPercentage:
-- CameraZoomInterpSpeed:
-- bCanAim:
+- DefaultAimingSpeed: This is read from the SKGProceduralAnimComponent on whatever you are holding, such as a firearm. It does not get overridden by any attachments on the firearm by default. To have attachments affect your aiming speed, you will want to incorporate the provided stats system.
+- bAllowCameraZoom: If this is true, when you aim your camera will zoom in by CameraZoomPercentage percent at the CameraZoomInterpSpeed.
+- CameraZoomPercentage: How much the camera should zoom in while aiming.
+- CameraZoomInterpSpeed: How fast the camera should zoom in/out when aiming.
+- bCanAim: Whether or not this procedural anim component can be used to aim.
 
 ### SKGPDACycleAimingPointSettings
 
