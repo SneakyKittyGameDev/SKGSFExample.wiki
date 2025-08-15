@@ -4,9 +4,9 @@ The purpose of the implementation of data assets is to make adjustments easier, 
 ## Initialize Data Assets
 ### SKGPDAOffhandIKInitialize
 <img width="347" height="182" alt="image" src="https://github.com/user-attachments/assets/77a490ec-f3a2-4fcd-9a47-5af96694c85f" /><br>
-- OffhandIKMeshName:
-- LeftHandIKSocketName: 
-- RightHandIKSocketName: 
+- OffhandIKMeshName: This is the name of the mesh component that will contain the Left and Right HandIKSocketName, such as a firearm, handguard, forward grip, etc.
+- LeftHandIKSocketName: This is the name of the left hand ik socket on the mesh defined in OffhandIKMeshName. If you are in the typical right hand dominate (right handed) this is the socket that will be used. If you call SetOffhandIKToLeftHand (this is the default) it will use the this socket.
+- RightHandIKSocketName: This is the name of the right hand ik socket on the mesh defined in OffhandIKMeshName. If you are in the left hand dominate (left handed) mode then this is the socket that will be used. If you call SetOffhandIKToRightHand it will use this socket.
 
 ### SKGPDAProceduralAnimInitialize
 
