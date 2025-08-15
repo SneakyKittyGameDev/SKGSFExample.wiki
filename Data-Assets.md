@@ -107,3 +107,19 @@ Location and Rotation settings are the same, one is for held actor location move
 - MaxLocation: Same as the above but for location.
 - RotationMultiplier: How much to increase the rotation amount by. Higher = more influence from your rotation.
 - LocationMultiplier: Same as the above but for location.
+
+# Muzzle
+### SKGPDAMuzzleInitialize
+<img width="375" height="152" alt="image" src="https://github.com/user-attachments/assets/8d8f032f-41ca-4c1f-8bd9-883510772916" /><br>
+- MuzzleMeshComponentName: Name of the mesh component that has the MuzzleSocketName, such as a barrel, suppress, muzzle device, etc.
+- MuzzleSocketName: Name of the socket used for the end of the muzzle where you want projectiles to launch from as well as for firearm collision.
+
+### SKGPDAMuzzleSettings
+<img width="552" height="331" alt="image" src="https://github.com/user-attachments/assets/85a344a4-9751-4932-bb28-e56383a39819" /><br>
+- MuzzleTag: This is used to figure out which muzzle device should be used. For example, if you had a m4 with a barrel, your barrel would have the muzzle settings of MuzzleComponentType.Barrel. If you added a muzzle device to the barrel, then a suppressor to the muzzle device, the suppressor would have the tag of MuzzleComponentType.Suppressor. This lets the system know to use the suppressor, not the muzzle device, or the barrel.
+- GameplayTags: Just gameplay tags for the data asset.
+- bUseMuzzleTemperatureSystem: If true, when you call ShotPerformed on the SKGFirearmComponent or a specific SKGMuzzleComponent, it will accumulate temperature each shot as well as cool down.
+- MaxMuzzleTemperatureFahrenheit: Max temperature you want the muzzle to reach in Fahrenheit.
+- MuzzleStartGlowTemperature: This is the temperature you want the muzzle to reach for it to start to glow. This is intended to be hooked into the heat up material provided with the example project. See the suppressor for an example.
+- IncreaseMuzzleTemperatureAmountFahrenheit: How much the muzzle device should cool down each tick.
+- DecreaseMuzzleTemperatureAmountPerTick: 
