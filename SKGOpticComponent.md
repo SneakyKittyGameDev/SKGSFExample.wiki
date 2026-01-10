@@ -12,7 +12,7 @@ There are three data assets used for this component, SKGPDAOpticInitialize, SKGP
 ![image](https://github.com/user-attachments/assets/de0b010d-de16-40c3-ba6f-66e8c0e4a815)
 - Tick Interval: This is the rate at which the scene capture will tick. If it's set to 60, it will tick 60 times a second. If you set it to 0, it will tick once per frame.
 - Resolution X/Y: This is the resolution of the render target the optic component will create. Note the higher the resolution the higher the performance hit.
-### Parameter Name(s): These are the parameter names used in the provided optic materials. If you are using my materials for your optics, then these will not need to be touched. If you are not using my materials, then you already know what to do.
+- Parameter Name(s): These are the parameter names used in the provided optic materials. If you are using my materials for your optics, then these will not need to be touched. If you are not using my materials, then you already know what to do.
 
 ## SKGPDAOpticReticleSettings
 ![image](https://github.com/user-attachments/assets/8a2c4c5d-d19f-4ff7-9f5e-23f039fe8cde)
