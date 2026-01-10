@@ -3,7 +3,7 @@ This component is basically a LeftHandIKComponent, but since it supports left an
 
 # Overview
 There are two data assets used for this component, SKGPDAOffhandIKInitialize and SKGPDAOffhandIKSettings. To setup the component, create these data assets and assign them to your SKGOffhandIKComponentin the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
-## Initialize
+## SKGPDAOffhandIKInitialize
 ### Off Hand IKMesh name:
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6eff0306-fca3-45b1-93f5-f4e1967d17d7)
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/b8d6b2d9-717f-48dd-8783-d173d4e253e3)
@@ -11,6 +11,7 @@ This is the name of the mesh that it reads the socket from, such as the firearm 
 ### Left/Right Hand IKSocket Name
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/d067558a-920b-456f-a198-fbd3f86b3b53)
 This is the name of the socket to use for the offhand to be positioned to.
+## SKGPDAOffhandIKSettings
 ### Left/Right Hand IKPose
 This is the pose to play for the offhand. Example of use is forward grips. You likely want a different pose on the offhand for vertical grips, no grip, and angled grips.
 ### Off Hand IKTag
