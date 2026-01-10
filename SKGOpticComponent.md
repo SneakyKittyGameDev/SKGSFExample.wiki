@@ -1,13 +1,16 @@
-The purpose of this component is to act like an interface to the SKGOpticSceneCaptureComponent so you don't interact with it directly, as well as offer several optic relation settings and functionality. For example it handles reticle brightness, cycling reticles, zeroing, magnification, etc.
+The purpose of this component is to act like an interface to the SKGOpticSceneCaptureComponent so you don't interact with it directly, as well as offer several optic relation settings and functionality. For example it handles reticle brightness, cycling reticles, zeroing, magnification, etc.\
 
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/61dc5278-22b8-4af2-90cb-4cd592825762)
-# Details Panel
-## Initalize
+# Overview
+There are three data assets used for this component, SKGPDAOpticInitialize, SKGPDAOpticReticleSettings, and SKGPDAOpticZeroSettings. To setup the component, create these data assets and assign them to your SKGOpticComponent in the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
+## SKGPDAOpticInitialize
 ### Optic Mesh Name
 The Optic Mesh Name is the name of the Static/Skeletal Mesh Component on your blueprint.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2ac84251-3cad-4154-a95b-f06bceda904b)
 ### Optic Scene Capture Component Name
 The Optic Scene Capture Component Name is the name of SKGOpticSceneCaptureComponent added to your magnified optics. This is not a mandatory field and is only used on optics that have the SKGOpticSceneCaptureComponent on them. This is subject to modification in the future as I want to support both zooming with a SKGOpticSceneCaptureComponent as well as traditional style without.
+### Tick Interval
+This is the rate at which the scene capture will tick. If it's set to 60, it will tick 60 times a second. If you set it to 0, it will tick once per frame.\
+<img width="399" height="224" alt="image" src="https://github.com/user-attachments/assets/de0b010d-de16-40c3-ba6f-66e8c0e4a815" />
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/de620fdf-4469-4926-8978-530412e96676)
 ### Gameplay Tags
 Each component comes with the gameplay tag interface already setup in the case that you might want to utilize one of the components with GAS (Gameplay Ability System).
