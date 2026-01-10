@@ -17,16 +17,11 @@ There are two data assets used for this component, SKGPDALightLaserInitialize an
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/31367b3a-ed5f-4edc-95cd-1b3e3556bc97)
 ### Laser Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/72d0b6e2-ed75-465d-be7b-66af3f1cf889)
-#### Max Laser Distance
-This is the furthest distance the laser can go. If it goes beyond this range it essentially becomes invisible.
-#### Laser Scale Factor
-This depends on the length of the mesh used as the laser. In the example the laser mesh is 20cm long, so a value of 20 is used for the scale factor. If it was 10cm long, a value of 10 would be used.
-#### Infrared Laser Material
-This section may be removed in the near future in favor of the night vision material function.
-##### Laser
-This is the material the laser will switch to when infrared mode is enabled.
-##### Laser Dot
-This is the material the laser dot will switch to when infrared mode is enabled.
+- Max Laser Distance: This is the furthest distance the laser can go. If it goes beyond this range it essentially becomes invisible.
+- Laser Scale Factor: This depends on the length of the mesh used as the laser. In the example the laser mesh is 20cm long, so a value of 20 is used for the scale factor. If it was 10cm long, a value of 10 would be used.
+- Infrared Laser Material: This section may be removed in the near future in favor of the night vision material function.
+- Laser: This is the material the laser will switch to when infrared mode is enabled.
+- Laser Dot: This is the material the laser dot will switch to when infrared mode is enabled.
 
 ### Light Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/c82f1e83-90c5-4f2e-8883-4e57e8524e99)
