@@ -26,6 +26,14 @@ This is the material index that your using for your reticle on your mesh. For ex
 ![image](https://github.com/user-attachments/assets/0fe3afbd-678a-4034-af5c-17c16a3ced32)
 But on this LPVO the index is 2.\
 ![image](https://github.com/user-attachments/assets/f9f60f1c-fe9d-4450-87d0-978bdf75193a)
+### Supports Night Vision
+If this is true, it simply allows you to use the Reticle Night Vision Brightness Settings and swap to/from them.
+### Reticle Material
+This is the material you will use for this optic. It is used in conjunction with the below Reticle Textures array.
+### Reticle Textures
+These are an array of reticles that get assigned to your Reticle Material. Index 0 is the default, so when the optic is created, it assigns index 0 (T_Reticle_Holosight with all Red color channels in the above screenshot) to it so you now have a red reticle. When you cycle to the next reticle with the CycleReticle function it would go to index 1 and show the same reticle with a green color.
+### Unaimed Reticle Material
+
 
 
 
