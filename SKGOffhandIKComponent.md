@@ -2,7 +2,7 @@ This component is basically a LeftHandIKComponent, but since it supports left an
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/cce86834-9263-47ec-b73e-9eff69849ad4)
 
 # Overview
-There are two data assets used for this component, SKGPDAOffhandIKInitialize and SKGPDAOffhandIKSettings. To setup the component, create these data assets and assign them to your SKGOffhandIKComponentin the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
+There are two data assets used for this component, SKGPDAOffhandIKInitialize and SKGPDAOffhandIKSettings. To setup the component, create these data assets and assign them to your SKGOffhandIKComponent in the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
 ## SKGPDAOffhandIKInitialize
 ### Off Hand IKMesh name:
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6eff0306-fca3-45b1-93f5-f4e1967d17d7)
