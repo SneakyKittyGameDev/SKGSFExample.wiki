@@ -25,7 +25,7 @@ Open up the C_LookAtChamberLocation curve and keyframe the XYZ at frame 0 with a
 ### Configure The Pose Setting
 Now we want to add this as a pose to our firearm. In order to do that, we need to create a new data asset of SKGPDAProceduralPoseSettings. Locate the Curve Tag and set it to our LookAtChamber tag we just made.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/4c184fc9-bafb-45db-8be1-d8fcaf660a1d)\
-Now lets assign the curves for testing. In order for this to work, both the To AND From Curves will need to be set. Additionally, we need to set the Play Rate to something other than 0 so we will start with 4. Now lets go ahead and enable interpolation, set the interpolation time to 4, interpolation speed to 10, and interpolation speed multiplier to 5 and give it a try. Tweak as you see fit.
+Now lets assign the curves for testing. In order for this to work, both the To AND From Curves will need to be set. Additionally, we need to set the Play Rate to something other than 0 so we will start with 4. Now lets go ahead and enable interpolation, set the interpolation time to 4, interpolation speed to 10, and interpolation speed multiplier to 5 and give it a try. Tweak as you see fit.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/cfcb2a6c-d3f6-4bbd-8e81-338a4e806eb9)\
 Now we just need to add this pose to our firearm. So open up your firearm blueprint, go to the SKGProceduralAnimComponent, click the + beside Pose Settings Data Assets and set it.\
 ![image](https://github.com/user-attachments/assets/322924fc-135c-4722-a972-67f06036bcb4)
