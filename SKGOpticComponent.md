@@ -41,7 +41,7 @@ But on this LPVO the index is 2.\
 
 
 
-### Optic Zero Settings
+### SKGPDAOpticZeroSettings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/624b2a2c-b7b2-4f29-a1dc-7bf96b04cdd9)\
 The Optic Zero Settings apply only to magnified optics using the SKGOpticSceneCaptureComponent (Currently).
 - Adjustment Type - Adjustment Amount: The Adjustment Amount option changes based on the Adjustment Type. If MRAD you will see MRADAdjustment Amount, if MOA you will see MOAAdjustment Amount.\
