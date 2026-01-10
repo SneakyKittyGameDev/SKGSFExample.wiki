@@ -2,7 +2,7 @@ The purpose of this component is to offer a consistent point in which to read th
 ![image](https://github.com/user-attachments/assets/e9abab2d-243e-41ae-84f3-51a6f1aac75c)
 
 # Overview
-There are two data assets used for the muzzle component, SKGPDAMuzzleInitialize and SKGPDAMuzzleSettings. To setup the muzzle component, create these data assets and assign them to your SKGMuzzleComponent in the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
+There are two data assets used for this component, SKGPDAMuzzleInitialize and SKGPDAMuzzleSettings. To setup the muzzle component, create these data assets and assign them to your SKGMuzzleComponent in the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
 ## SKGPDAMuzzleInitialize
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/b5d90cca-955b-48c5-88b5-35c3e4151384)
 ### Muzzle Mesh Component Name
