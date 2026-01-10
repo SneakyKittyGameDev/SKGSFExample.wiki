@@ -1,4 +1,4 @@
-This component is basically a LeftHandIKComponent, but since it supports left and right hand it is called OffHandIKComponent. It is meant to handle the offhand positioning and pose. This component in the example is added to the firearm, handguard, and forward grips.
+This component is basically a LeftHandIKComponent, but since it supports left and right hand it is called OffHandIKComponent. It is meant to handle the offhand positioning and pose. This component in the example is added to the firearm, handguard, and forward grips.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/cce86834-9263-47ec-b73e-9eff69849ad4)
 
 # Details Panel
