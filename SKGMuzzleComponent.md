@@ -1,4 +1,4 @@
-The purpose of this component is to offer a consistent point in which to read the muzzle transform, as well as offer a muzzle temperature system. The way it works is if you have just a barrel, it will utilize the barrel, if you add a muzzle device it will use that muzzle device, if you add a suppressor onto that muzzle device it will use the suppressor to read the muzzle information from.
+The purpose of this component is to offer a consistent point in which to read the muzzle transform, as well as offer a muzzle temperature system. The way it works is if you have just a barrel, it will utilize the barrel, if you add a muzzle device it will use that muzzle device, if you add a suppressor onto that muzzle device it will use the suppressor to read the muzzle information from.\
 ![image](https://github.com/user-attachments/assets/e9abab2d-243e-41ae-84f3-51a6f1aac75c)
 
 # Overview
