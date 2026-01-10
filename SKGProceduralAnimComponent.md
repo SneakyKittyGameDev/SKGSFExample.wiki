@@ -1,11 +1,70 @@
 This component serves several purposes. For firearms, it allows for various offsets for third person and slight adjustments to your idle animation, aiming, movement sway, movement and rotation lag, deadzone, recoil, procedural poses, point aiming, and a few more small things. When added to attachments such as optics or lasers, it is used for aiming. The settings have many settings for Spring Interpolation for Stiffness, Critical Dampening Factor, Mass, and Target Velocity Amount. If you are unsure what these are for, google them as the settings are exposed for all spring interpolation procedurals.
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/04b98bd9-7407-407d-ae98-66c205c40cb3)
 
-# Details Panel
-## Initialize
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/ea4e7d46-44ff-4b51-a07f-14682dfb0fd0)
-### Procedural Mesh Name
-This is the name of the mesh that the component finds and stores for use in calculating information such as the aiming. This would be the static or skeletal mesh component of your firearm, optic, laser, etc.
+
+### SKGPDAProceduralAnimInitialize
+<img width="581" height="407" alt="image" src="https://github.com/user-attachments/assets/70546c67-93cc-44e6-9a52-9b1b66338f58" /><br>
+<img width="796" height="707" alt="image" src="https://github.com/user-attachments/assets/411f7d14-8f9d-40f9-82b1-263caee1768e" /><br>
+- ProceduralMeshName: This is the name of the mesh component that will contain the ProceduralAimSocketNames such as a Firearm mesh or Optic mesh.
+- ProceduralAimSocketNames: These are the aim sockets. For most games, a single aim socket is sufficient, but you can have several. For example, the Elcan optic has built in iron sights on the top of the housing, so it can have 2. Look at the reference to the above image, that optic has 3 so I added 3 aim sockets that the player can cycle between while playing.
+- RightHandDominatePointAimAimSocketIndex: This is typically only going to be on firearms. If you want to point aim (typically represented in games by rolling the firearm and not aiming with the sights) while in right handed mode, this is the socket that gets used.
+- LeftHandDominatePointAimAimSocketIndex: Same as the above but for left handed mode.
+- CanUseLeftHandDominate: Whether or not you can use left handed mode (again this is intended to be used solely on whatever actor your holding) when trying to switch.
+- ProceduralAnimGameplayTag: This is useful if you are trying to setup your anim graph to blend by gameplay tag for an idle animation. For example, if you had an M4 and a SKS, the M4's SKGDAProceduralAnimInitializeSettings will have the M4 tag here, the SKS would have the SKS tag. Then in your anim graph, you can simply fetch the tag from the procedural anim component of whatever your holding and blend with it. This is optional.
+- GameplayTags: Tags you want this data asset to have. No use by default.
+
+## Settings
+### SKGPDAAimingSettings
+<img width="384" height="336" alt="image" src="https://github.com/user-attachments/assets/b659e9d0-b80f-462c-94b7-d712ba735842" /><br>
+- ForwardAxis: This is the forward axis of the mesh you are using. Epic states that X is forward in the engine, but they produce content in their examples with Y forward meshes. The meshes provided in this example project are Y forward, so the Forward Axis is set to Y.
+- AimingDistance: This is the default aiming distance you want to use. For example, if this is on a firearm with a value of 8, the aim point will be 8 units in front of the root of the firearm (in the example m4, the root is at the pistol grip, so 8 units in front of that is how far away the firearm will be. This is hard to describe so I recommend playing around with it). If you add an optic with an AimingDistance of 5, this will be added to 13 units in front of the root.
+- bUseFixedAimingDistance: Following the above scenario, if you enabled this on your optic, then regardless of where the optic is on your firearm and whatever AimingDistance settings were set on the firearm, your optics aim socket will be 5 units in front of your camera (assuming AimingDistance is set to 5).
+- DefaultAimingSpeed: This is read from the SKGProceduralAnimComponent on whatever you are holding, such as a firearm. It does not get overridden by any attachments on the firearm by default. To have attachments affect your aiming speed, you will want to incorporate the provided stats system.
+- bAllowCameraZoom: If this is true, when you aim your camera will zoom in by CameraZoomPercentage percent at the CameraZoomInterpSpeed.
+- CameraZoomPercentage: How much the camera should zoom in while aiming.
+- CameraZoomInterpSpeed: How fast the camera should zoom in/out when aiming.
+- bCanAim: Whether or not this procedural anim component can be used to aim.
+
+### SKGPDACycleAimingPointSettings
+<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/c9799145-d104-4424-8f2c-dc1d1a41d520" /><br>
+These are the settings that apply when you cycle between aiming points. This can be going to/from point aiming, to/from different optics, or to/from different aiming sockets on the same optic.
+
+### SKGPDADeadzoneSettings
+<img width="443" height="325" alt="image" src="https://github.com/user-attachments/assets/ab4ee21a-d904-4e4b-97fa-a4e032f16cce" /><br>
+- bUseDeadzone: Whether or not to use deadzone. You can also not add this data asset and achieve the same effect.
+- PitchRate: This is the rate at which the deadzone pitch (up/down) will move in relation to your camera. Higher = faster.
+- YawRate: Same as the above but left/right.
+- PitchLimit: This is the limit of how high/low what your holding can move in relation to your camera. Higher = more.
+- YawLimit: Same as the above but left/right.
+- InterpolationSpeed: This is how fast what your holding will move to the new point. Higher = faster, lower = more smoothed out and slower.
+- bDisableDeadzoneWhileAiming: If true, deadzone will be disabled when aiming.
+- bAlwaysInterpolateBackToCenter: If true, deadzone will interpolate itself back to center when you are not moving your mouse.
+- InterpolateBackToCenterSpeed: This is the speed at which deadzone will be interpolating back to center. Higher = move to center faster.
+- DeadzoneAimingDisableInterpolationSpeed: This is the same as the above, but only applies when bDisableDeadzoneWhenAiming is true. When you aim, this is the speed at which the aim point interpolates back to the center of the screen.
+
+### SKGPDAMovementLagSettings
+<img width="708" height="500" alt="image" src="https://github.com/user-attachments/assets/244cec9d-e446-4b6b-ac15-cbf34bd46e99" /><br>
+- bUseMovementLag: Whether or not we want to use movement lag. Can get the same effect by not setting this data asset.
+- bDisableForwardMovementLagWhenAiming: If true, the pitch of the firearm (up/down) will not happen when moving forward/backward when aiming.
+- bUseSpringInterpolation: If true, the movement lag will use spring interpolation, if false it will use normal interpolation (InterpSpeed).
+- ForwardBackwardNormalizedMax: The smaller the value, the more the pitch of the firearm will change as you move forward/backward.
+- LeftRightNormalizedMax: Same as the above but with left/right movement and it affects the roll of the firearm.
+- UpDownNormalizedMax: Same as the above but with up/down movement such as crouching or jumping.
+- ForwardBackwardMultiplier: This is the multiplier for forward/backward movement. Setting it to a negative inverts the direction.
+- Multiplier: Same as the above for for the Pitch/Yaw/Roll.
+- InterpSpeed: This is the interpolation speed for when bUseSpringInterpolation is set to false.
+
+### SKGPDAMovementSwaySettings
+<img width="520" height="462" alt="image" src="https://github.com/user-attachments/assets/fbca8093-3171-494e-b383-567af54df60f" /><br>
+Location and Rotation settings are the same, one is for held actor location movement, one is for held actor rotation.
+- bUseMovementSway: Whether or not we want to use movement sway. Can get the same effect by not setting this data asset.
+- Multiplier: This is how much to multiply the Curve's values by so you can get different amounts of movement from the same curves.
+- MultiplierInterpolationRate: You can control the multplier at runtime by calling SetMovementSwayMultiplier on the SKGShooterPawnComponent that your pawn has, likewise this can be reset to the default by calling ResetMovementSwayMultiplier. The MultiplierInterpolationRate is what lets the change in this multiplier be smooth.
+- Curve: This is the curve used for the XYZ.
+- InterpSpeed: This is for interpolating through the curve. Useful if you wish to switch curves at runtime to help blend it out.
+
+
+
+
 ### Procedural Aim Socket Names
 These are the sockets to be used for aiming. For an optic where you want a single aim point, you would create a socket with the name X and position it in the center of the glass. Make sure the socket name matches that in the Procedural Aim Socket Names array. You can have as many of these as you wish. In the example below with this Elcan, you would have two, one for the glass and one for the iron sights on top of the body.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/bd3dbcb5-34ec-4cc6-b870-30bcc14dacc1)
