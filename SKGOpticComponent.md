@@ -19,46 +19,9 @@ This is the resolution of the render target the optic component will create. Not
 ### Parameter Name(s)
 These are the parameter names used in the provided optic materials. If you are using my materials for your optics, then these will not need to be touched. If you are not using my materials, then you already know what to do.
 
-## Settings
-### Reticle Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6f930e86-50b5-4bc6-a7b7-47ce86484bcd)
+## SKGPDAOpticReticleSettings
+<img width="567" height="1304" alt="image" src="https://github.com/user-attachments/assets/8a2c4c5d-d19f-4ff7-9f5e-23f039fe8cde" />
 
-#### Reticle Material Index
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/828892d6-f0cc-4623-8336-cef16c6f6256)
-The Reticle Material Index is the material index that will be used for the reticle. In the examples below the Holosight has the material index of 1 while the Thermal optic has a material index of 0.
-
-#### Reticle Materials
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/a0d663ac-0dd6-41df-9520-6c0fc2c11540)
-The Reticle Materials is an array of materials you can use to cycle between. For example if I want to be able to cycle between a red and green reticle, I would have two entries with one being red and one being green.
-
-#### Un Aimed Reticle Material - Un Aimed Capture Delay
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/bd6510b7-85c1-41ce-ab4c-2699af4fe123)
-The Un Aimed Reticle Material and Un Aimed Capture Delay applies to magnified optics using a SKGOpticSceneCaptureComponent . When you stop aiming, it will wait the amount of time specified in the Un Aimed Capture Delay before changing the reticle material to the one specified in the Reticle Material. This is useful if you want to change it to something such as a simple glass material.
-
-#### Reticle Brightness Parameter Name - Reticle Brightness Settings - Reticle Night Vision Brightness Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/6566adef-858e-48d2-9802-ff19e321ab1f)
-The Reticle Brightness Parameter Name applies to the reticle brightness parameter in the material instance. Provided in the example project are many materials and material functions already preconfigured for you. The default parameter name "ReticleBrightness" applies to the provided material parameter names.\
-The Reticle Brightness settings are different brightness levels you want the reticles to have that you can cycle through. The Reticle Night Vision Brightness Settings are the same but only apply when the optic is in Night Vision Mode.
-
-
-
-### Magnification Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/13afab19-1260-4eec-9eea-3543ada90534)
-The Magnification Settings apply only to magnified optics using the SKGOpticSceneCaptureComponent (Currently).
-
-#### Magnifications
-Magnifications is an array of zoom levels/magnification you want the optic to use. For example, the provided LPVO uses 1.0, 2.5, 5.0, 8.0 as it is a 1-8 power optic.
-
-#### Smooth Zoom - Smooth Zoom Rate
-If Smooth Zoom is enables, as you change magnifications it will change smoothly between the magnifications ate a speed specified in Smooth Zoom Rate.
-
-#### Shrink Eyebox With Magnification - Shrink Eyebox Multiplier
-The Shrink Eyebox With Magnification option is for some added realism. As you zoom in with your optic in real life, your eyebox will shrink and make it more difficult to keep your eye centered in the eyebox. With Shrink Eyebox With Magnification enabled, it will scale as you zoom in/out based on your Shrink Eyebox Multiplier setting.
-
-#### Is First Focal Plane
-Some optics are First Focal Plane, some are Second Focal Plane.\
-First Focal Plane: Your reticle will scale up/down with your magnification.\
-Second Focal Plane: Your reticle will not scale/change at all as you change magnifications.
 
 
 ### Optic Zero Settings
