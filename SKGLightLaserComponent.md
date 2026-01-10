@@ -1,8 +1,9 @@
-The purpose of this component is to offer a simple to use flashlight and laser whether it be handheld or a firearm attachment. You do not need to setup both a flashlight and a laser, one or the other can be used such as only a flashlight or only a laser or both.
+The purpose of this component is to offer a simple to use flashlight and laser whether it be handheld or a firearm attachment. You do not need to setup both a flashlight and a laser, one or the other can be used such as only a flashlight or only a laser or both.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/e838c31f-4ace-4cbd-ab20-e0f157e9ce5f)
 
-# Details Panel
-## Initialize
+# Overview
+There are two data assets used for this component, SKGPDALightLaserInitialize and SKGPDALightLaserSettings. To setup the component, create these data assets and assign them to your SKGLightLaserComponent in the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
+## SKGPDALightLaserInitialize
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/87b24aec-98d1-4f64-aef1-ca4bce204e87)
 ### Light Component Name
 This is the name of the light component. In the example it is a spotlight.
@@ -16,7 +17,7 @@ This is the name of the laser dot to be used.
 ### Has Infrared Mode
 If this is true, this light/laser can go in/out of infrared mode (for use with night vision).
 
-## Settings
+## SKGPDALightLaserSettings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/31367b3a-ed5f-4edc-95cd-1b3e3556bc97)
 ### Laser Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/72d0b6e2-ed75-465d-be7b-66af3f1cf889)
