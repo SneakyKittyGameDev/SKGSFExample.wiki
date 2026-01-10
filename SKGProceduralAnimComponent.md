@@ -25,9 +25,46 @@ This component serves several purposes. For firearms, it allows for various offs
 - CameraZoomInterpSpeed: How fast the camera should zoom in/out when aiming.
 - bCanAim: Whether or not this procedural anim component can be used to aim.
 
+### SKGPDAProceduralOffsets
+<img width="687" height="550" alt="image" src="https://github.com/user-attachments/assets/6068277f-18f0-48c5-894b-143f079a8dd5" /><br>
+- First/ThirdPersonBasePoseOffset: This affects the base pose so you can modify your idle position and everything without needing to adjust your animations. I do recommend not doing this and instead doing it by correcting your animations.
+- ThirdPersonRightHandedAimingOffset: This offset is for when you are aiming. If you are watching someone else aim with no offset, the optic will align directly in front of the camera which is likely in the center of your characters head. This lets you see the person aiming with an offset instead so you can bring the firearm over to the shoulder.
+- ThirdPersonLeftHandedAimingOffset: Same as the above but used when you are in left hand dominant mode.
+
 ### SKGPDACycleAimingPointSettings
 <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/c9799145-d104-4424-8f2c-dc1d1a41d520" /><br>
 These are the settings that apply when you cycle between aiming points. This can be going to/from point aiming, to/from different optics, or to/from different aiming sockets on the same optic.
+
+### SKGPDAMovementSwaySettings
+<img width="520" height="462" alt="image" src="https://github.com/user-attachments/assets/fbca8093-3171-494e-b383-567af54df60f" /><br>
+Location and Rotation settings are the same, one is for held actor location movement, one is for held actor rotation.
+- bUseMovementSway: Whether or not we want to use movement sway. Can get the same effect by not setting this data asset.
+- Multiplier: This is how much to multiply the Curve's values by so you can get different amounts of movement from the same curves.
+- MultiplierInterpolationRate: You can control the multplier at runtime by calling SetMovementSwayMultiplier on the SKGShooterPawnComponent that your pawn has, likewise this can be reset to the default by calling ResetMovementSwayMultiplier. The MultiplierInterpolationRate is what lets the change in this multiplier be smooth.
+- Curve: This is the curve used for the XYZ.
+- InterpSpeed: This is for interpolating through the curve. Useful if you wish to switch curves at runtime to help blend it out.
+
+### SKGPDAMovementLagSettings
+<img width="708" height="500" alt="image" src="https://github.com/user-attachments/assets/244cec9d-e446-4b6b-ac15-cbf34bd46e99" /><br>
+- bUseMovementLag: Whether or not we want to use movement lag. Can get the same effect by not setting this data asset.
+- bDisableForwardMovementLagWhenAiming: If true, the pitch of the firearm (up/down) will not happen when moving forward/backward when aiming.
+- bUseSpringInterpolation: If true, the movement lag will use spring interpolation, if false it will use normal interpolation (InterpSpeed).
+- ForwardBackwardNormalizedMax: The smaller the value, the more the pitch of the firearm will change as you move forward/backward.
+- LeftRightNormalizedMax: Same as the above but with left/right movement and it affects the roll of the firearm.
+- UpDownNormalizedMax: Same as the above but with up/down movement such as crouching or jumping.
+- ForwardBackwardMultiplier: This is the multiplier for forward/backward movement. Setting it to a negative inverts the direction.
+- Multiplier: Same as the above for for the Pitch/Yaw/Roll.
+- InterpSpeed: This is the interpolation speed for when bUseSpringInterpolation is set to false.
+
+### SKGPDARotationLagSettings
+<img width="677" height="602" alt="image" src="https://github.com/user-attachments/assets/07ff7b28-861d-4999-afcc-666d6e82ed8d" /><br>
+- These settings are performed via your rotation IE your mouse movement as you turn left/right/up/down.
+- bUseRotationLag: If false, rotation lag will not be used. Not setting the data asset also gives the same effect.
+- bUseSpringInterpolation: Whether or not to use spring interpolation.
+- MaxRotation: What is the max rotation in the Pitch/Yaw/Roll that the rotation lag can rotate to.
+- MaxLocation: Same as the above but for location.
+- RotationMultiplier: How much to increase the rotation amount by. Higher = more influence from your rotation.
+- LocationMultiplier: Same as the above but for location.
 
 ### SKGPDADeadzoneSettings
 <img width="443" height="325" alt="image" src="https://github.com/user-attachments/assets/ab4ee21a-d904-4e4b-97fa-a4e032f16cce" /><br>
@@ -42,32 +79,9 @@ These are the settings that apply when you cycle between aiming points. This can
 - InterpolateBackToCenterSpeed: This is the speed at which deadzone will be interpolating back to center. Higher = move to center faster.
 - DeadzoneAimingDisableInterpolationSpeed: This is the same as the above, but only applies when bDisableDeadzoneWhenAiming is true. When you aim, this is the speed at which the aim point interpolates back to the center of the screen.
 
-### SKGPDAMovementLagSettings
-<img width="708" height="500" alt="image" src="https://github.com/user-attachments/assets/244cec9d-e446-4b6b-ac15-cbf34bd46e99" /><br>
-- bUseMovementLag: Whether or not we want to use movement lag. Can get the same effect by not setting this data asset.
-- bDisableForwardMovementLagWhenAiming: If true, the pitch of the firearm (up/down) will not happen when moving forward/backward when aiming.
-- bUseSpringInterpolation: If true, the movement lag will use spring interpolation, if false it will use normal interpolation (InterpSpeed).
-- ForwardBackwardNormalizedMax: The smaller the value, the more the pitch of the firearm will change as you move forward/backward.
-- LeftRightNormalizedMax: Same as the above but with left/right movement and it affects the roll of the firearm.
-- UpDownNormalizedMax: Same as the above but with up/down movement such as crouching or jumping.
-- ForwardBackwardMultiplier: This is the multiplier for forward/backward movement. Setting it to a negative inverts the direction.
-- Multiplier: Same as the above for for the Pitch/Yaw/Roll.
-- InterpSpeed: This is the interpolation speed for when bUseSpringInterpolation is set to false.
-
-### SKGPDAMovementSwaySettings
-<img width="520" height="462" alt="image" src="https://github.com/user-attachments/assets/fbca8093-3171-494e-b383-567af54df60f" /><br>
-Location and Rotation settings are the same, one is for held actor location movement, one is for held actor rotation.
-- bUseMovementSway: Whether or not we want to use movement sway. Can get the same effect by not setting this data asset.
-- Multiplier: This is how much to multiply the Curve's values by so you can get different amounts of movement from the same curves.
-- MultiplierInterpolationRate: You can control the multplier at runtime by calling SetMovementSwayMultiplier on the SKGShooterPawnComponent that your pawn has, likewise this can be reset to the default by calling ResetMovementSwayMultiplier. The MultiplierInterpolationRate is what lets the change in this multiplier be smooth.
-- Curve: This is the curve used for the XYZ.
-- InterpSpeed: This is for interpolating through the curve. Useful if you wish to switch curves at runtime to help blend it out.
-
-### SKGPDAProceduralOffsets
-<img width="687" height="550" alt="image" src="https://github.com/user-attachments/assets/6068277f-18f0-48c5-894b-143f079a8dd5" /><br>
-- First/ThirdPersonBasePoseOffset: This affects the base pose so you can modify your idle position and everything without needing to adjust your animations. I do recommend not doing this and instead doing it by correcting your animations.
-- ThirdPersonRightHandedAimingOffset: This offset is for when you are aiming. If you are watching someone else aim with no offset, the optic will align directly in front of the camera which is likely in the center of your characters head. This lets you see the person aiming with an offset instead so you can bring the firearm over to the shoulder.
-- ThirdPersonLeftHandedAimingOffset: Same as the above but used when you are in left hand dominant mode.
+### SKGPDARecoilSettings
+<img width="533" height="1099" alt="image" src="https://github.com/user-attachments/assets/0143a273-8ea5-49e5-a708-ef732d9bfcbe" /><br>
+- Recoil is driven by a curve, so control rotation will have a curve, location and rotation of the held actor will also have one. The Random variables are to add variation. For example with the RecoilRotation PitchRandom, it is between 2 and 5. This means each time you shoot, the muzzle will flip up a different amount.
 
 ### SKGPDAProceduralPoseSettings
 <img width="621" height="1151" alt="image" src="https://github.com/user-attachments/assets/85461046-fd5d-4781-a3d0-e4fbd336b85c" /><br>
@@ -82,20 +96,6 @@ Location and Rotation settings are the same, one is for held actor location move
 - InterpolationTime: This is how many frames it will interpolate through before it stops (in the screenshot it's set to 5, meaning it will only interpolate for the first 5 frames).
 - InterpolationSpeed: This is how fast the interpolation rate is.
 - InterpolationSpeedMultiplier: TODO
-
-### SKGPDARecoilSettings
-<img width="533" height="1099" alt="image" src="https://github.com/user-attachments/assets/0143a273-8ea5-49e5-a708-ef732d9bfcbe" /><br>
-- Recoil is driven by a curve, so control rotation will have a curve, location and rotation of the held actor will also have one. The Random variables are to add variation. For example with the RecoilRotation PitchRandom, it is between 2 and 5. This means each time you shoot, the muzzle will flip up a different amount.
-
-### SKGPDARotationLagSettings
-<img width="677" height="602" alt="image" src="https://github.com/user-attachments/assets/07ff7b28-861d-4999-afcc-666d6e82ed8d" /><br>
-- These settings are performed via your rotation IE your mouse movement as you turn left/right/up/down.
-- bUseRotationLag: If false, rotation lag will not be used. Not setting the data asset also gives the same effect.
-- bUseSpringInterpolation: Whether or not to use spring interpolation.
-- MaxRotation: What is the max rotation in the Pitch/Yaw/Roll that the rotation lag can rotate to.
-- MaxLocation: Same as the above but for location.
-- RotationMultiplier: How much to increase the rotation amount by. Higher = more influence from your rotation.
-- LocationMultiplier: Same as the above but for location.
 
 ### Procedural Aim Socket Names
 These are the sockets to be used for aiming. For an optic where you want a single aim point, you would create a socket with the name X and position it in the center of the glass. Make sure the socket name matches that in the Procedural Aim Socket Names array. You can have as many of these as you wish. In the example below with this Elcan, you would have two, one for the glass and one for the iron sights on top of the body.
