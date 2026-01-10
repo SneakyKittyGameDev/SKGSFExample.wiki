@@ -5,17 +5,13 @@ The purpose of this component is to offer a simple to use flashlight and laser w
 There are two data assets used for this component, SKGPDALightLaserInitialize and SKGPDALightLaserSettings. To setup the component, create these data assets and assign them to your SKGLightLaserComponent in the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
 ## SKGPDALightLaserInitialize
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/87b24aec-98d1-4f64-aef1-ca4bce204e87)
-### Light Component Name
-This is the name of the light component. In the example it is a spotlight.
+- Light Component Name: This is the name of the light component. In the example it is a spotlight.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/835dc30d-6c4e-4258-835e-e46a12ebfac6)
-### Laser Mesh Component Name
-This is the name of the laser mesh to be used.
+- Laser Mesh Component Name: This is the name of the laser mesh to be used.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/2e449ff5-d0f7-4259-92b9-c2e8b87016cc)
-### Laser Dot Component Name
-This is the name of the laser dot to be used.
+- Laser Dot Component Name: This is the name of the laser dot to be used.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/62b9190b-fe9d-4783-b9be-7ac09b9b7fbf)
-### Has Infrared Mode
-If this is true, this light/laser can go in/out of infrared mode (for use with night vision).
+- Has Infrared Mode: If this is true, this light/laser can go in/out of infrared mode (for use with night vision).
 
 ## SKGPDALightLaserSettings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/31367b3a-ed5f-4edc-95cd-1b3e3556bc97)
