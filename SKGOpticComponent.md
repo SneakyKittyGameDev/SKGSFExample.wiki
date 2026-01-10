@@ -20,12 +20,12 @@ This is the resolution of the render target the optic component will create. Not
 These are the parameter names used in the provided optic materials. If you are using my materials for your optics, then these will not need to be touched. If you are not using my materials, then you already know what to do.
 
 ## SKGPDAOpticReticleSettings
-![image](https://github.com/user-attachments/assets/8a2c4c5d-d19f-4ff7-9f5e-23f039fe8cde)\
+![image](https://github.com/user-attachments/assets/8a2c4c5d-d19f-4ff7-9f5e-23f039fe8cde)
 ### Reticle Material Index
 This is the material index that your using for your reticle on your mesh. For example, on this Holographic sight, the index is 1.\
-![image](https://github.com/user-attachments/assets/0fe3afbd-678a-4034-af5c-17c16a3ced32)\
+![image](https://github.com/user-attachments/assets/0fe3afbd-678a-4034-af5c-17c16a3ced32)
 But on this LPVO the index is 2.\
-![image](https://github.com/user-attachments/assets/f9f60f1c-fe9d-4450-87d0-978bdf75193a)\
+![image](https://github.com/user-attachments/assets/f9f60f1c-fe9d-4450-87d0-978bdf75193a)
 
 
 
