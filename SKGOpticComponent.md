@@ -10,12 +10,14 @@ The Optic Mesh Name is the name of the Static/Skeletal Mesh Component on your bl
 The Optic Scene Capture Component Name is the name of SKGOpticSceneCaptureComponent added to your magnified optics. This is not a mandatory field and is only used on optics that have the SKGOpticSceneCaptureComponent on them. This is subject to modification in the future as I want to support both zooming with a SKGOpticSceneCaptureComponent as well as traditional style without.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/de620fdf-4469-4926-8978-530412e96676)
 
-## Scene Capture Settings
+### Scene Capture Settings
 ![image](https://github.com/user-attachments/assets/de0b010d-de16-40c3-ba6f-66e8c0e4a815)
 ### Tick Interval
-This is the rate at which the scene capture will tick. If it's set to 60, it will tick 60 times a second. If you set it to 0, it will tick once per frame.\
-### Gameplay Tags
-Each component comes with the gameplay tag interface already setup in the case that you might want to utilize one of the components with GAS (Gameplay Ability System).
+This is the rate at which the scene capture will tick. If it's set to 60, it will tick 60 times a second. If you set it to 0, it will tick once per frame.
+### Resolution X/Y
+This is the resolution of the render target the optic component will create. Note the higher the resolution the higher the performance hit.
+### Parameter Name(s)
+These are the parameter names used in the provided optic materials. If you are using my materials for your optics, then these will not need to be touched. If you are not using my materials, then you already know what to do.
 
 ## Settings
 ### Reticle Settings
