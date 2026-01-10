@@ -62,7 +62,7 @@ Some optics are First Focal Plane, some are Second Focal Plane. First Focal Plan
 
 
 ### Optic Zero Settings
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/624b2a2c-b7b2-4f29-a1dc-7bf96b04cdd9)
+![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/624b2a2c-b7b2-4f29-a1dc-7bf96b04cdd9)\
 The Optic Zero Settings apply only to magnified optics using the SKGOpticSceneCaptureComponent (Currently).
 
 #### Adjustment Type - Adjustment Amount
