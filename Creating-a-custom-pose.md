@@ -23,10 +23,13 @@ Open up the C_LookAtChamberLocation curve and keyframe the XYZ at frame 0 with a
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/0fa3ffc1-d243-4964-acb9-9be6d55afe71)
 
 ### Configure The Pose Setting
-Now we want to add this as a pose to our firearm. Lets go to our firearms ProceduralAnimComponent and locate the Pose Settings in the Details Panel. Locate the Curve Tag and set it to our LookAtChamber tag we just made.\
+Now we want to add this as a pose to our firearm. In order to do that, we need to create a new data asset of SKGPDAProceduralPoseSettings. Locate the Curve Tag and set it to our LookAtChamber tag we just made.\
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/4c184fc9-bafb-45db-8be1-d8fcaf660a1d)
-Now lets assign the curves for testing. In order for this to work, both the To AND From Curves will need to be set. Additionally, we need to set the Play Rate to something other than 0 so we will start with 4, then the Curve End Time needs to be set to the end point of the curve. This would be the last frame of either the Location or Rotation curve depending on whichever is longest. In my case it is 12. Now lets go ahead and enable interpolation, set the interpolation time to 4, interpolation speed to 10, and interpolation speed multiplier to 5.
+Now lets assign the curves for testing. In order for this to work, both the To AND From Curves will need to be set. Additionally, we need to set the Play Rate to something other than 0 so we will start with 4. Now lets go ahead and enable interpolation, set the interpolation time to 4, interpolation speed to 10, and interpolation speed multiplier to 5 and give it a try. Tweak as you see fit.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/cfcb2a6c-d3f6-4bbd-8e81-338a4e806eb9)
+Now we just need to add this pose to our firearm. So open up your firearm blueprint, go to the SKGProceduralAnimComponent, click the + beside Pose Settings Data Assets and set it.
+![image](https://github.com/user-attachments/assets/322924fc-135c-4722-a972-67f06036bcb4)
+
 
 ### Testing our pose
 If using the example project, you can go to the BP_SKGSFExamplePawn and go to the Firearm event graph. There you will see inputs for short stock,  high port, low port, etc. You can either swap the tag in one of these or duplicate one of these and swap the tag. For the sake of simpleness, I swapped the short stock tag for ProceduralPose.LookAtChamber.\
