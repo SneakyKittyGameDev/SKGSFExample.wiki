@@ -21,6 +21,11 @@ These are the parameter names used in the provided optic materials. If you are u
 
 ## SKGPDAOpticReticleSettings
 <img width="567" height="1304" alt="image" src="https://github.com/user-attachments/assets/8a2c4c5d-d19f-4ff7-9f5e-23f039fe8cde" />
+### Reticle Material Index
+This is the material index that your using for your reticle on your mesh. For example, on this Holographic sight, the index is 1.\
+<img width="1331" height="591" alt="image" src="https://github.com/user-attachments/assets/0fe3afbd-678a-4034-af5c-17c16a3ced32" />
+But on this LPVO the index is 2.\
+<img width="1320" height="360" alt="image" src="https://github.com/user-attachments/assets/f9f60f1c-fe9d-4450-87d0-978bdf75193a" />
 
 
 
