@@ -1,5 +1,5 @@
 This section is for the Pose Settings of the [Procedural Anim Component](SKGProceduralAnimComponent#pose-settings). When I refer to Third Person I'm referring to either being in third person mode or looking at remote clients.\
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/04c4ad53-aa58-4f84-ac7a-e83c571d3c5f)
+<img width="568" height="832" alt="image" src="https://github.com/user-attachments/assets/8df98871-403c-4358-850b-90151d743da2" />
 
 # Overview
 The system is quite simple. It uses an array of poses that are based around gameplay tags where each tag represents a curve. This allows you to create an unlimited amount of poses to do whatever you want and perform them by calling a function with that tag. For example if you want to go to a pose you call PerformProceduralPose and pass in the tag you want as well as whether or not to play the exit pose. Setting the Exit Pose to true will perform the From Curve, setting it to true will perform the To Curve.\
