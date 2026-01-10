@@ -1,9 +1,9 @@
 The purpose of this component is to offer a consistent point in which to read the muzzle transform, as well as offer a muzzle temperature system. The way it works is if you have just a barrel, it will utilize the barrel, if you add a muzzle device it will use that muzzle device, if you add a suppressor onto that muzzle device it will use the suppressor to read the muzzle information from.
+![image](https://github.com/user-attachments/assets/e9abab2d-243e-41ae-84f3-51a6f1aac75c)
 
-![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/e0e0c6bd-95a1-4473-bc99-3f9f25626847)
-
-# Details Panel
-## Initialize
+# Overview
+There are two data assets used for the muzzle component, SKGPDAMuzzleInitialize and SKGPDAMuzzleSettings. To setup the muzzle component, create these data assets and assign them to your SKGMuzzleComponent in the details panel. The images down below are before the change to the data assets was made, but it makes it easier to show in the screenshots what I'm referring to for the settings.
+## SKGPDAMuzzleInitialize
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/b5d90cca-955b-48c5-88b5-35c3e4151384)
 ### Muzzle Mesh Component Name
 This is the name of the mesh to be used for the muzzle. If you have a barrel, it is the barrel mesh, if you have a complete firearm with a barrel, it is your firearm mesh, same thing with a muzzle device.
@@ -11,6 +11,7 @@ This is the name of the mesh to be used for the muzzle. If you have a barrel, it
 ### Muzzle Socket Name
 This is the name of the socket to be used for the muzzle. It is used for figuring out the projectile launch transform as well as the firearm collision end point.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/66926c90-8085-4415-b741-7a908ad97220)
+## SKGPDAMuzzleSettings
 ### Muzzle Tag
 This is used to distinguish which muzzle should be used. For example, if you have a complete firearm with a barrel, the firearm will have the tag Barrel. If you have a barrel as an attachment it will use the tag Barrel. If you have a muzzle brake, that will use the tag MuzzleDevice, if you have a suppressor, that will use the tag Suppressor.
 
