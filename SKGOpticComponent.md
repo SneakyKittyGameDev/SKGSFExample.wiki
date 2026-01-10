@@ -21,6 +21,7 @@ These are the parameter names used in the provided optic materials. If you are u
 
 ## SKGPDAOpticReticleSettings
 ![image](https://github.com/user-attachments/assets/8a2c4c5d-d19f-4ff7-9f5e-23f039fe8cde)
+## Reticle Settings
 ### Reticle Material Index
 This is the material index that your using for your reticle on your mesh. For example, on this Holographic sight, the index is 1.\
 ![image](https://github.com/user-attachments/assets/0fe3afbd-678a-4034-af5c-17c16a3ced32)
@@ -32,8 +33,31 @@ If this is true, it simply allows you to use the Reticle Night Vision Brightness
 This is the material you will use for this optic. It is used in conjunction with the below Reticle Textures array.
 ### Reticle Textures
 These are an array of reticles that get assigned to your Reticle Material. Index 0 is the default, so when the optic is created, it assigns index 0 (T_Reticle_Holosight with all Red color channels in the above screenshot) to it so you now have a red reticle. When you cycle to the next reticle with the CycleReticle function it would go to index 1 and show the same reticle with a green color.
-### Unaimed Reticle Material
+### Un Aimed Reticle Material and Un Aimed Capture Delay
+The Un Aimed Reticle Material and Un Aimed Capture Delay applies to magnified optics using a SKGOpticSceneCaptureComponent. When you stop aiming, it will wait the amount of time specified in the Un Aimed Capture Delay before changing the reticle material to the one specified in the Reticle Material. This is useful if you want to change it to something such as a simple glass material.
+### Reticle Brightness Parameter Name
+This is the default name used in the provided reticle materials to control the brightness.
+### Reticle Brightness Settings
+The Reticle Brightness settings are different brightness levels you want the reticles to have that you can cycle through. The Reticle Night Vision Brightness Settings are the same but only apply when the optic is in Night Vision Mode.
+### Reticle Night Vision Brightness Settings
+This is the same as the above Reticle Brightness Settings but only apply to when the optic is in night vision mode.
+### Weighted Blendables
+This applies to thermals. For example, the thermal in the example has several of these set. This lets you cycle through them using the CycleNextWeightedBlendable function.\
+![image](https://github.com/user-attachments/assets/b16b445e-cc38-4e3b-8094-a8da1bd53a53)
+### Eyebox Position Socket
+This is the socket used to center the eyebox. Typically your aim socket is sufficient so it's defaulted to S_Aim.
 
+## Magnification Settings
+### Magnifications
+Magnifications is an array of zoom levels/magnification you want the optic to use. For example, the provided LPVO uses 1.0, 3, 6, and 8.0 as it is a 1-8 power optic.
+### Sensitivity Scale
+If you use my magnification sensitivity multiplier, this sensitivity scale is used to let you control the mouse sensitivity on a per optic basis.
+### Smooth Zoom and Smooth Zoom Rate
+If Smooth Zoom is enables, as you change magnifications it will change smoothly between the magnifications ate a speed specified in Smooth Zoom Rate.
+### Shrink Eyebox With Magnification and Shrink Eyebox Multiplier
+The Shrink Eyebox With Magnification option is for some added realism. As you zoom in with your optic in real life, your eyebox will shrink and make it more difficult to keep your eye centered in the eyebox. With Shrink Eyebox With Magnification enabled, it will scale as you zoom in/out based on your Shrink Eyebox Multiplier setting.
+### Is First Focal Plan
+Some optics are First Focal Plane, some are Second Focal Plane. First Focal Plane: Your reticle will scale up/down with your magnification. Second Focal Plane: Your reticle will not scale/change at all as you change magnifications.
 
 
 
