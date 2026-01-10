@@ -22,7 +22,7 @@ There are two data assets used for this component, SKGPDALightLaserInitialize an
 - Laser: This is the material the laser will switch to when infrared mode is enabled.
 - Laser Dot: This is the material the laser dot will switch to when infrared mode is enabled.
 
-### Light Settings
+## Light Settings
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/c82f1e83-90c5-4f2e-8883-4e57e8524e99)
 - Light Strobe Interval: This is how delay between strobes when the light is set to be in strobe mode.
 - Light Intensities: This is an array of light brightness's that can be cycles through.
