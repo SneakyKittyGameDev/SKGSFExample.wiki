@@ -1,4 +1,4 @@
-The purpose of this component is to allow for convenient events and fast easy access to your [SKGAttachmentComponents](SKGAttachmentComponent). It is mandatory if you are using the [SKGFirearmComponent](SKGFirearmComponent), but optional otherwise.
+The purpose of this component is to allow for convenient events and fast easy access to your [SKGAttachmentComponents](SKGAttachmentComponent). It is completely optional as you do not need to use my attachment system to handle attachments.
 ![image](https://github.com/SneakyKittyGameDev/SKGSFExample/assets/29245429/5cefa93a-4456-47cb-bdc9-3484a1440436)
 
 # Details Panel
